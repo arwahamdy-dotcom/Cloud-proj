@@ -180,7 +180,7 @@ def main():
             w = csv.writer(f, lineterminator="\n")
             w.writerow(["request_id", "prompt", "pair_id"])
             w.writerows(reqs)
-        with open(ep, "w", encoding="utf-8") as f:
+        with open(ep, "w", encoding="utf-8", newline="\n") as f:
             for e in evals:
                 f.write(json.dumps(e, ensure_ascii=False) + "\n")
         norms[name] = {norm(p) for _, p, _ in reqs}

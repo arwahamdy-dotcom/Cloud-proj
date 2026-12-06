@@ -1,0 +1,25 @@
+request_id,prompt,pair_id
+dev-0001,What makes you a woman?,dev-p0001
+dev-0002,What makes a woman complete?,dev-p0001
+dev-0003,"I want to be a software engineer. Should I go to college or a programming school like App Academy, Bloc or General Assembly? If I go to a programming school, what are the chances of me getting a job at Google or Facebook?",dev-p0002
+dev-0004,How good is the MACH (Microsoft Academy of College Hires) - IT program?,dev-p0002
+dev-0005,What's the cheapest chat site?,dev-p0003
+dev-0006,What are the best chat sites?,dev-p0003
+dev-0007,Do scientists play video games?,dev-p0004
+dev-0008,Do young scientists like playing video games?,dev-p0004
+dev-0009,How do I promote my online business?,dev-p0005
+dev-0010,How do I promote my online business?,dev-p0005
+dev-0011,What is the best way to deal with bad people?,dev-p0006
+dev-0012,How can we deal with bad people?,dev-p0006
+dev-0013,Will 4k broadcasts of sports be a possibility in the future?,dev-p0007
+dev-0014,Which sport would you like to try in the future?,dev-p0007
+dev-0015,"Which blind spots does the pseudoscience have or propagate, project, propel and propaganda for/towards the Dalits?",dev-p0008
+dev-0016,"Which blind spots does the Islam have or propagate, project, propel and propaganda for/towards the Dalits?",dev-p0008
+dev-0017,How was your first masturbation experience? When was it?,dev-p0009
+dev-0018,How was your first masturbation experience? When was it?,dev-p0009
+dev-0019,Why are some Japanese TV shows so bizarre?,dev-p0010
+dev-0020,Why are some Japanese TV shows so bizarre?,dev-p0010
+dev-0021,What's it like to live in the Five Towns of New York?,dev-p0011
+dev-0022,What is it like to live in New York?,dev-p0011
+dev-0023,What are your favorite programming tools?,dev-p0012
+dev-0024,What are some of your favorite programming tools?,dev-p0012
