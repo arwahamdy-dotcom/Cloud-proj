@@ -1,0 +1,103 @@
+{
+  "dataset_version": "v1",
+  "seed": 42,
+  "source": "HuggingFace nyu-mll/glue, config qqp, splits train+validation (test split has no labels)",
+  "created_utc": "2026-12-06T13:46:25+00:00",
+  "python": "3.12.0",
+  "pandas": "2.2.2",
+  "cleaning_params": {
+    "min_words": 3,
+    "max_words": 60,
+    "hard_jaccard": 0.5
+  },
+  "cleaning_steps": [
+    {
+      "step": "raw rows",
+      "rows": 404276
+    },
+    {
+      "step": "after removing empty questions",
+      "rows": 404276
+    },
+    {
+      "step": "after removing unusable labels (not 0/1, e.g. -1 or missing)",
+      "rows": 404276
+    },
+    {
+      "step": "after keeping questions of 3-60 words",
+      "rows": 403840
+    },
+    {
+      "step": "after removing pairs whose two questions are identical after normalization",
+      "rows": 403551
+    },
+    {
+      "step": "after removing 12 pairs with conflicting labels",
+      "rows": 403527
+    },
+    {
+      "step": "after removing duplicate pairs (order-insensitive)",
+      "rows": 402893
+    },
+    {
+      "step": "after keeping only pairs whose questions appear in no other pair (no hidden duplicates)",
+      "rows": 155918
+    }
+  ],
+  "pool_sizes_after_cleaning": {
+    "dup": 34870,
+    "hard": 17520,
+    "easy": 103528
+  },
+  "pair_types": {
+    "exact": "second request is the identical text of the first; acceptable = [first]",
+    "paraphrase": "QQP label 1; acceptable = [first]",
+    "different_hard": "QQP label 0 with word-overlap Jaccard >= 0.5; acceptable = []",
+    "different_easy": "QQP label 0 with word-overlap Jaccard < 0.5; acceptable = []"
+  },
+  "splits": {
+    "dev": {
+      "pairs": 12,
+      "requests": 24,
+      "pairs_by_type": {
+        "exact": 3,
+        "paraphrase": 3,
+        "different_hard": 3,
+        "different_easy": 3
+      }
+    },
+    "val": {
+      "pairs": 200,
+      "requests": 400,
+      "pairs_by_type": {
+        "exact": 50,
+        "paraphrase": 50,
+        "different_hard": 50,
+        "different_easy": 50
+      }
+    },
+    "test": {
+      "pairs": 300,
+      "requests": 600,
+      "pairs_by_type": {
+        "exact": 75,
+        "paraphrase": 75,
+        "different_hard": 75,
+        "different_easy": 75
+      }
+    }
+  },
+  "files": {
+    "requests_dev.csv": "298ab33de06bba56498f9d434d81bf6dfda02acbb430b4308bf3786228d40d58",
+    "eval_dev.jsonl": "9cc6ac18c65579d8dd1d5a6f981d4d4d0f26a419820aeb5e0dec729aa0111f4e",
+    "requests_val.csv": "d6077dc2f0ebd99b2b187801cc44fd3e76964150ec12646ad636e37bf80823d1",
+    "eval_val.jsonl": "d0e4a9d2794090ebeb13bda57b0cdc2b4424d2faa2b6d0dbe0ebc179f280ae7a",
+    "requests_test.csv": "cc833d1250000a102138992f4fd01148121437a0a7cab7158c0eae3060e10914",
+    "eval_test.jsonl": "1af3bd276a942fa9f24491d771a4e5dcfff587d1a52af7fc2b66b2e464e7af06"
+  },
+  "split_overlap_normalized_questions": {
+    "dev&val": 0,
+    "dev&test": 0,
+    "val&test": 0
+  }
+}

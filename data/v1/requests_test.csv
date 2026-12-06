@@ -1,0 +1,601 @@
+request_id,prompt,pair_id
+test-0001,Is it possible to make a drug or therapy that will grant eidetic memory?,test-p0001
+test-0002,WHAT ARE THE SALARIES PAID BY HUL COMPANY FOR NIT STUDENTS?,test-p0001
+test-0003,What steps can I take to avoid getting infected by chickenpox from another infected person?,test-p0002
+test-0004,What are the different possible careers you can enter into after studying User Experience Design?,test-p0002
+test-0005,Why is North Face such an esteemed brand in America?,test-p0003
+test-0006,Are The North Face jackets worth their price?,test-p0003
+test-0007,Is Pope Francis taking another swipe at Donald Trump on his statement about fake news?,test-p0004
+test-0008,Is Pope Francis taking a swipe at Trump with his remark on fake news?,test-p0004
+test-0009,"""Why do serial killers keep """"trophies""""?""",test-p0005
+test-0010,Do all serial killers take trophies?,test-p0005
+test-0011,How do I prepare for the UGC NET geography?,test-p0006
+test-0012,How do I prepare for the UGC NET geography?,test-p0006
+test-0013,How is Bill Gates richer than Steve Jobs though Apple is a more valuable company compared to Microsoft?,test-p0007
+test-0014,"Who was a better person, Steve Jobs or Bill Gates?",test-p0007
+test-0015,"Had Lennon not died in 1980, could there have been a Beatles reunion?",test-p0008
+test-0016,Had John Lennon survived do you think a Beatles reunion would have inevitably happened?,test-p0008
+test-0017,Why did the Soviet Union lose the Winter War of 1939?,test-p0009
+test-0018,Why did the Russians lose the Winter War?,test-p0009
+test-0019,How can I learn to forgive others?,test-p0010
+test-0020,How can I learn to forgive others?,test-p0010
+test-0021,How can I have a perfect life?,test-p0011
+test-0022,What are good ways to have the perfect life?,test-p0011
+test-0023,My boyfriend wants to perform cunnilingus on me when I am having my periods. What should I do?,test-p0012
+test-0024,What should I do if a guy wants to perform cunnilingus on me and I'm having my period?,test-p0012
+test-0025,Which are the best B2B marketplaces for agriculture? Is there one specialized in this industry?,test-p0013
+test-0026,How do I find B2B marketplace in USA?,test-p0013
+test-0027,Is there another name for gothic architecture?,test-p0014
+test-0028,"""Why is """"Gothic"""" architecture called that name?""",test-p0014
+test-0029,Is caste system Slavery?,test-p0015
+test-0030,Is caste system Slavery?,test-p0015
+test-0031,Is all that glitters gold?,test-p0016
+test-0032,Is all that glitter is gold?,test-p0016
+test-0033,I get distracted and lose concentration easily. What should I do to get back on track? Can this be related to impatience?,test-p0017
+test-0034,I get distracted and lose concentration easily. What should I do to get back on track? Can this be related to impatience?,test-p0017
+test-0035,Why my command prompt is displaying this message?,test-p0018
+test-0036,"I have a perfect BMI, heart & maintain a healthy diet but my cholesterol is high. I am on statins & aspirins to check it. How can I be off medicines?",test-p0018
+test-0037,Who is the best industrial chemist in the world?,test-p0019
+test-0038,Who is the best chemist in the world?,test-p0019
+test-0039,What percentile in CAT will be required to get admission in IIM-A/B/C/L with the following credentials?,test-p0020
+test-0040,What percentile in CAT will be required to get admission in IIM-A/B/C and other iims(new) OBC category with the following credentials?,test-p0020
+test-0041,What do the breeders represent in Mad Max?,test-p0021
+test-0042,What do the breeders represent in Mad Max?,test-p0021
+test-0043,How does Adderall help with anxiety?,test-p0022
+test-0044,How does Adderall help with anxiety?,test-p0022
+test-0045,What are the highest paying teenage jobs?,test-p0023
+test-0046,What are the highest paying teenage jobs?,test-p0023
+test-0047,How do I stop the feeling of longing for someone?,test-p0024
+test-0048,How can I stop having feelings for someone who I know is wrong for me?,test-p0024
+test-0049,"Is Adderall/Ritalin easily available in Bangalore, India?",test-p0025
+test-0050,Is Vyvanse available in India?,test-p0025
+test-0051,I am 23 and despite cleaning of my face regularly I am having pustules on cheeks. What should I do?,test-p0026
+test-0052,I am 23 and despite of cleaning my face regularly I am having pustules specifically on cheeks. What should I do?,test-p0026
+test-0053,"""What is a good analysis of the poem """"Spring Pools"""" by Robert Frost?""",test-p0027
+test-0054,"""What is the meaning of the poem """"Provide, Provide"""" by Robert Frost?""",test-p0027
+test-0055,How much is the White House worth?,test-p0028
+test-0056,Is there any job opportunity for Agricultural or Food Engineering either in govt or private sector?,test-p0028
+test-0057,Which is the Best Bulk SMS Re sellers in Indore?,test-p0029
+test-0058,Which is the Best Bulk SMS Re sellers in Noida?,test-p0029
+test-0059,How useful is Stanford's Advanced Computer Security Certification?,test-p0030
+test-0060,How useful is the Advance Certificate in Management if I am planning for an MBA after two years?,test-p0030
+test-0061,Why can't I buy an airsoft gun in New York?,test-p0031
+test-0062,Why is Airsoft not allowed in Singapore?,test-p0031
+test-0063,Is it worth spending 8.5k-9k alone for publishing paper just to get into good university with GRE 310?,test-p0032
+test-0064,"I am in my second year of engineering, I want to prepare for CAT exams.Can anyone suggest me some online websites for coaching?",test-p0032
+test-0065,Why is gravity constant?,test-p0033
+test-0066,Why is gravity constant?,test-p0033
+test-0067,Are mobiles harmful for the health?,test-p0034
+test-0068,Are mobiles harmful for health?,test-p0034
+test-0069,"Telepathy: What would happen if anyone/everyone could read each others thoughts, feelings and fears?",test-p0035
+test-0070,"Telepathy: What would happen if anyone/everyone could read each others thoughts, feelings and fears?",test-p0035
+test-0071,A compound has the molecular formula XeOn where n is the number of oxygen atoms. What is the equivalent of n when the dipole moment of the compound is minimum?,test-p0036
+test-0072,A compound has the molecular formula XeOn where n is the number of oxygen atoms. What is the equivalent of n when the dipole moment of the compound is minimum?,test-p0036
+test-0073,Are there any real life megacorporations?,test-p0037
+test-0074,Is really Brahmin are from Russia?,test-p0037
+test-0075,How do you solve Ax = b when x and b are known n-dimensional vectors but the (n x n)-matrix A is unknown?,test-p0038
+test-0076,"I've seen vectors described as direction and magnitude, and also as a one dimensional matrix. Are these concepts somehow related, or merely homonyms?",test-p0038
+test-0077,"Can a marriage recover from the other spouse having an extramarital affair? If so, how?",test-p0039
+test-0078,How can one recover from an affair?,test-p0039
+test-0079,Was Quora down?,test-p0040
+test-0080,Is/was Quora down?,test-p0040
+test-0081,"Has a student or applicant successfully sued a university for incompetence, unprofessionalism, or mishandling of academic or administrative matters?",test-p0041
+test-0082,Does engineering college plays an important role or it doesnt matter in the path of making a successful career (for a cse student)?,test-p0041
+test-0083,Why do the people of West Bengal elect Mamta when they know the truth about her?,test-p0042
+test-0084,Why do the people of West Bengal elect Mamta when they know the truth about her?,test-p0042
+test-0085,How do I Find a Digital Marketing Company in Australia?,test-p0043
+test-0086,How do I find a digital marketer in Singapore?,test-p0043
+test-0087,Electrical motor rewinding diagram?,test-p0044
+test-0088,Why is Superman the best superhero?,test-p0044
+test-0089,Who is the favorite to win the Gold Medal in Men's Basketball in the Rio 2016 Olympics?,test-p0045
+test-0090,Who is the favorite to win the Gold Medal in Men's football in the Rio 2016 Olympics?,test-p0045
+test-0091,Why is orange chicken unhealthy?,test-p0046
+test-0092,How bad is Orange Chicken for you?,test-p0046
+test-0093,What are some common examples of ethnic traits?,test-p0047
+test-0094,What are some of the most common examples of dominant traits?,test-p0047
+test-0095,Why do people talk to infants in weird tones?,test-p0048
+test-0096,Why do people talk to infants in weird tones?,test-p0048
+test-0097,"How can I dissolve a metal like tin, titanium and aluminum in water? Could I use ammonia or is there another method?",test-p0049
+test-0098,What is the water displacement method? How is it used and what are some examples?,test-p0049
+test-0099,Who was the first pianist to record the complete works of Fauré?,test-p0050
+test-0100,Who was the first pianist to record the complete works of Mozart?,test-p0050
+test-0101,What are the best books on agile project management?,test-p0051
+test-0102,What are the best books on agile project management and scrum?,test-p0051
+test-0103,What are the advantages of having a girlfriend or a boyfriend?,test-p0052
+test-0104,What are advantages and disadvantages of having a girlfriend in college?,test-p0052
+test-0105,At what age does a woman begin menopause?,test-p0053
+test-0106,At what age does a woman begin menopause?,test-p0053
+test-0107,Has this invention undergone changes as the years went by and what are those changes?,test-p0054
+test-0108,Has the iPhone undergone changes as the years went by and what are those changes?,test-p0054
+test-0109,How much one can save in The Netherlands?,test-p0055
+test-0110,How much you can save in The Netherlands?,test-p0055
+test-0111,What are negative interest rates?,test-p0056
+test-0112,What is negative interest rate?,test-p0056
+test-0113,How do I apologize to her for being needy?,test-p0057
+test-0114,How do I deal with someone who has a big ego and won't apologize for his/her mistakes?,test-p0057
+test-0115,Will Denver be awarded a nonstop flight to China?,test-p0058
+test-0116,Will Denver be awarded a nonstop flight to China?,test-p0058
+test-0117,How do I be more sensual?,test-p0059
+test-0118,How does one become more sensual?,test-p0059
+test-0119,What impact do you wish to have on the business analytics industry?,test-p0060
+test-0120,How do big data and analytics reports impact a business' productivity?,test-p0060
+test-0121,How can we improve the shell scripting knowledge in UNIX environment?,test-p0061
+test-0122,How can we improve shell scripting in UNIX environment?,test-p0061
+test-0123,"""""""No happiness without order, no order without authority"""" What's your opinion on that quote?""",test-p0062
+test-0124,What is the meaning of straight to series order?,test-p0062
+test-0125,Is there anything permanent in this world?,test-p0063
+test-0126,What is permanent in this world?,test-p0063
+test-0127,How do speed sensor circuits work?,test-p0064
+test-0128,How do speed sensors work?,test-p0064
+test-0129,How can I increase my wrist width?,test-p0065
+test-0130,How can I increase my wrist width?,test-p0065
+test-0131,What do you do on rainy days?,test-p0066
+test-0132,What do you do on rainy days?,test-p0066
+test-0133,How do I use bitcoin?,test-p0067
+test-0134,How do I use bitcoin in Singapore?,test-p0067
+test-0135,How do I format the content in HTML files for comparision?,test-p0068
+test-0136,Why the introduction of BSVI will make small diesel cars costlier?,test-p0068
+test-0137,Who would win in a battle against Deathstroke the Terminator and Captain America?,test-p0069
+test-0138,Who wins in a fight between Deathstroke and Captain America?,test-p0069
+test-0139,What should an 8th grader know before high school?,test-p0070
+test-0140,What are some tips you would give to an 8th grader going to high school?,test-p0070
+test-0141,When can we expect APPSC Group-I/II notification?,test-p0071
+test-0142,What is the ratio for APPSC AE notification?,test-p0071
+test-0143,Who is the worst teacher at IIT Bombay?,test-p0072
+test-0144,Who are the worst professors at IIT Bombay?,test-p0072
+test-0145,"What is the difference between public debt and external debt? For example, the level of debt-to-GDP is 104% in US. Is it a public or external debt?",test-p0073
+test-0146,What is the difference between financial debt and economic debt?,test-p0073
+test-0147,What is information and telecommunication engineering?,test-p0074
+test-0148,What is telecommunication engineering?,test-p0074
+test-0149,What is it like to have a high IQ?,test-p0075
+test-0150,What is it like to have a high IQ?,test-p0075
+test-0151,What do Democrats think of Peter Thiel's speech at the Republican National Convention?,test-p0076
+test-0152,What did Republicans think of Peter Thiel's speech at the Republican National Convention?,test-p0076
+test-0153,How did Albert Einstein learn Physics?,test-p0077
+test-0154,How did Albert Einstein learn Physics?,test-p0077
+test-0155,Are there any negative effects of cannabis?,test-p0078
+test-0156,Are there any negative effects of cannabis?,test-p0078
+test-0157,What is linear in linear algebra?,test-p0079
+test-0158,What is a vector in linear algebra?,test-p0079
+test-0159,My expected score in NEET-1 is 412 and I am from General category. Can I get medical seat in MBBS?,test-p0080
+test-0160,My score in NEET is 492 and I am from General category. Can I get a Government seat for MBBS?,test-p0080
+test-0161,What are the disadvantages of products produced from biotechnology?,test-p0081
+test-0162,What are the advantages of products produced from biotechnology?,test-p0081
+test-0163,How big does a land mass need to be before it's no longer considered an island?,test-p0082
+test-0164,Why is it that the only two ancient land mass groups (laurasia and gondwana) located at the same area on earth and not a single island located anywhere else?,test-p0082
+test-0165,How are inland deserts formed?,test-p0083
+test-0166,How do inland deserts form? How are they different from other deserts?,test-p0083
+test-0167,How do I keep motivated at the gym?,test-p0084
+test-0168,How do I keep motivated in the gym?,test-p0084
+test-0169,Why are car alarms so buggy?,test-p0085
+test-0170,What happens to cars that alarms won't shut off?,test-p0085
+test-0171,"I have never been in an IMAX theatre, I wanna know whats the difference between an ordinary theatre and IMAX?",test-p0086
+test-0172,What is the difference between IMAX And regular theatres?,test-p0086
+test-0173,Is there a way to get a user's friends' email address through Facebook API for php?,test-p0087
+test-0174,Is there any way to get a user's email address through Twitter OAuth API?,test-p0087
+test-0175,Is Donald Trump the white Kanye West?,test-p0088
+test-0176,Why is Kanye West friends with Donald Trump?,test-p0088
+test-0177,Is it necessary to learn C Language over Java?,test-p0089
+test-0178,Is it compulsory to learn C before I learn Java?,test-p0089
+test-0179,What happens in the brain of a sane person when they go insane?,test-p0090
+test-0180,"""Which criteria discriminate between a """"sane"""" person and an """"insane"""" person?""",test-p0090
+test-0181,Can all stimulants cause mania?,test-p0091
+test-0182,Can stimulants cause mania?,test-p0091
+test-0183,Clinton Family: What are the differences between Bill and Hillary as people?,test-p0092
+test-0184,Clinton Family: What are the differences between Bill and Hillary as politicians?,test-p0092
+test-0185,What are the functions of the pelvic girdle?,test-p0093
+test-0186,What are the functions of the pelvic girdle?,test-p0093
+test-0187,What is meant by 2S in trains?,test-p0094
+test-0188,What is meant by qualified?,test-p0094
+test-0189,If you can't lose fat and build muscle how do fat guys go through transformations and get ripped and buff?,test-p0095
+test-0190,"I am 25 and weigh 70kgs. My body fat is 10.1%. I am skinny. Is it good for me to bulk up and get ripped, or workout right away and build muscles?",test-p0095
+test-0191,How would you respond if a five year old boy asked you “how babies are made?”,test-p0096
+test-0192,What did you tell your children where babies come from?,test-p0096
+test-0193,What is the designation hierarchy in Sapient Nitro in Gurgaon?,test-p0097
+test-0194,What is the designation hierarchy in Sapient Global Markets in Gurgaon?,test-p0097
+test-0195,How buggy is Windows 10? How can those bugs be minimized?,test-p0098
+test-0196,How buggy is Windows 10? How can those bugs be minimized?,test-p0098
+test-0197,What are the best strip clubs in San Francisco?,test-p0099
+test-0198,What is the best strip club in San Francisco if you like women with curves?,test-p0099
+test-0199,"As a teacher, has there ever been a moment where you were flabbergasted or stunned by something someone did?",test-p0100
+test-0200,What is the Python conda root on iPython?,test-p0100
+test-0201,What should I do if I just want sex?,test-p0101
+test-0202,The girl I am falling for has a boyfriend who she lives with. What should I do?,test-p0101
+test-0203,How can I force myself to stay awake for a science experiment?,test-p0102
+test-0204,What do Americans think of their government propping up brutal dictatorships all over the world?,test-p0102
+test-0205,Has there ever actually been an international Jewish conspiracy?,test-p0103
+test-0206,Has there ever actually been an international Jewish conspiracy?,test-p0103
+test-0207,How can I find out the average length of time companies spend in the FTSE 100 and be able to plot? How has this changed over time?,test-p0104
+test-0208,How do I read Financial Times in the prospective of an accounting student?,test-p0104
+test-0209,Why is Goethe considered a genius?,test-p0105
+test-0210,Why is Goethe considered a genius?,test-p0105
+test-0211,Can colourblind people dream in colour?,test-p0106
+test-0212,Can colourblind people dream in colour?,test-p0106
+test-0213,What's wrong with an X-wing aircraft in real life?,test-p0107
+test-0214,How many wing(s) is/are needed to fly an aircraft?,test-p0107
+test-0215,Which are the NGOs with whom I can work from home and earn money?,test-p0108
+test-0216,Which are the NGOs with whom I can work from my home?,test-p0108
+test-0217,What is the meaning of Jhumla as told by Amit Shah?,test-p0109
+test-0218,What is the meaning of Jhumla as told by Amit Shah?,test-p0109
+test-0219,How did Dushka Zapata decide to write a book and use her answers on Quora for it?,test-p0110
+test-0220,"On the Quora website, which computer programming related question has had the most views, before anyone decided to answer it, and how many views did the question have?",test-p0110
+test-0221,What will be the effect of BREXIT on EU countries?,test-p0111
+test-0222,What will be the effect of BREXIT on EU countries?,test-p0111
+test-0223,What are fun things to do in Japan on the weekends?,test-p0112
+test-0224,What are some fun things to do in Japan?,test-p0112
+test-0225,What does it mean when your girlfriend wants to be single?,test-p0113
+test-0226,What does it mean when your girlfriend wants to be single?,test-p0113
+test-0227,Why should I read fiction?,test-p0114
+test-0228,Why should we read fiction?,test-p0114
+test-0229,How can I make $1 billion from $100?,test-p0115
+test-0230,How can I make $1 billion with $1?,test-p0115
+test-0231,What is raman scattering?,test-p0116
+test-0232,What is raman scattering used for?,test-p0116
+test-0233,Can anyone open an eBay store?,test-p0117
+test-0234,Can anyone open an eBay store?,test-p0117
+test-0235,What should you do when the person you love hates you?,test-p0118
+test-0236,What do you do when the person you most love hates you?,test-p0118
+test-0237,Where does the concept of karma first originated? What are the beliefs of karma?,test-p0119
+test-0238,Where does the concept of karma first originated?,test-p0119
+test-0239,What do NASA engineers and scientists think about Kerbal Space Program (KSP)?,test-p0120
+test-0240,What do NASA engineers and scientists think about Kerbal Space Program (KSP)?,test-p0120
+test-0241,Why does people are transferring amount at different account or its fake news in India?,test-p0121
+test-0242,"After marriage if couple is living away from husband's parents, then is the boy's staying away from his parents same as that of girls staying away?",test-p0121
+test-0243,What should a college graduate expect or prepare for under a trump presidency?,test-p0122
+test-0244,Find sp when cp is X and gain is rs4 percent?,test-p0122
+test-0245,What would you do if you were the dictator of India?,test-p0123
+test-0246,What would you do if you were the dictator of India?,test-p0123
+test-0247,What are good Youtube channels for data science?,test-p0124
+test-0248,What are good Youtube channels for data science?,test-p0124
+test-0249,What are some common Sunni first names that are not used by Shia?,test-p0125
+test-0250,What are some common Shia first names that are not used by Sunni?,test-p0125
+test-0251,Why is Shanghai the center of the world?,test-p0126
+test-0252,Why is Shanghai not the center of the world?,test-p0126
+test-0253,What should the ASEAN do to the Rohingya people?,test-p0127
+test-0254,What can ASEAN do about rohingya?,test-p0127
+test-0255,Can you give two examples of an ionic compound?,test-p0128
+test-0256,Can you give two examples of an ionic compound?,test-p0128
+test-0257,How much should I pay customs if I order any item from Ali Express to be delivered in India?,test-p0129
+test-0258,How much should I pay customs if I order any item from Ali Express to be delivered in Pakistan?,test-p0129
+test-0259,Was ancient Assyria a hoax? Or not?,test-p0130
+test-0260,Is ancient China a hoax? Or not?,test-p0130
+test-0261,How do I start a free blog and monetize from it?,test-p0131
+test-0262,How do I start a free blog and monetize from it?,test-p0131
+test-0263,What are some of your best simple recipes?,test-p0132
+test-0264,What are some of your best simple recipes?,test-p0132
+test-0265,Where does exchanged iPhones go? Does Apple resell them at a cheaper price to third world countries?,test-p0133
+test-0266,"What do people think of toilets in third world countries? If people in third world countries have toilets, do they use them? If they don't, why?",test-p0133
+test-0267,Is surgical attack by India is not first one as congress claims?,test-p0134
+test-0268,Has India conducted surgical strikes on Pakistan during Congress government?,test-p0134
+test-0269,Will you make a purchase on Black Friday or on Cyber Monday? Which is your favorite online retailer?,test-p0135
+test-0270,How do stores try and make Black Friday less crazy?,test-p0135
+test-0271,How do I prepare for ecet?,test-p0136
+test-0272,How should I prepare for Ecet?,test-p0136
+test-0273,What do the Australian Senate do?,test-p0137
+test-0274,What does the Australian Senate do?,test-p0137
+test-0275,How do you see who is following you on Quora?,test-p0138
+test-0276,Is there a way to see who is following me on Quora?,test-p0138
+test-0277,What Isaac Asimov should I read first?,test-p0139
+test-0278,Which book of Isaac Asimov should I read first?,test-p0139
+test-0279,What are the processes of a keyword research?,test-p0140
+test-0280,What is the process you take when doing keyword research?,test-p0140
+test-0281,Is the Canon 60D a good camera for video?,test-p0141
+test-0282,Is the Canon 60D a good camera for pictures?,test-p0141
+test-0283,How do I stop procrastinating and complete the work effectively and on time?,test-p0142
+test-0284,How do I work effectively with Todolists?,test-p0142
+test-0285,Will anything replace Facebook?,test-p0143
+test-0286,Will anything replace Facebook?,test-p0143
+test-0287,How many songs are sung by Shreya Ghoshal?,test-p0144
+test-0288,How many songs does Shreya Ghoshal sing?,test-p0144
+test-0289,Has Jimmy Wales asked or answered a question anonymously?,test-p0145
+test-0290,Has Jimmy Wales asked or answered a question anonymously?,test-p0145
+test-0291,What is the purpose of man on earth?,test-p0146
+test-0292,What is the purpose of man on earth?,test-p0146
+test-0293,What are the electrical applications of MEMS technology?,test-p0147
+test-0294,What is MEMS technology?,test-p0147
+test-0295,Who is the best bulk SMS provider in Kolkata?,test-p0148
+test-0296,"Who is the cheapest, most reliable bulk SMS provider in Kenya?",test-p0148
+test-0297,What is the Difference between Pulled Muscle and Pinched Nerve?,test-p0149
+test-0298,What is the difference between a pinched nerve and a pulled muscle?,test-p0149
+test-0299,How do you open an RTF file on Android?,test-p0150
+test-0300,How do you open an APK file?,test-p0150
+test-0301,What are the strongest majors in terms of job prospects and what are the weakest majors at UNC Greensboro?,test-p0151
+test-0302,What are the strongest majors in terms of job prospects and what are the weakest majors at UNC Wilmington?,test-p0151
+test-0303,Why did you decide to start smoking cigarettes again after a long period of being smoke-free?,test-p0152
+test-0304,What caused you to start smoking again after quitting (assuming you were clean for at least a month)?,test-p0152
+test-0305,How much water will I drink per day?,test-p0153
+test-0306,What is the right way to drink water and how much water should I drink as a adult per day?,test-p0153
+test-0307,Would you have sex with Donald Trump?,test-p0154
+test-0308,"If Donald Trump was gay, would you have sex with him?",test-p0154
+test-0309,What does swordfish taste like?,test-p0155
+test-0310,What does pandan taste like?,test-p0155
+test-0311,How is China's new satellite unhackable?,test-p0156
+test-0312,How is China's new satellite unhackable?,test-p0156
+test-0313,How can I be a good consultant?,test-p0157
+test-0314,How do I be a good consultant?,test-p0157
+test-0315,What are the effects of long term low dose mercury toxicity?,test-p0158
+test-0316,How dangerous is L-tryptophan in high doses over a long amount of time?,test-p0158
+test-0317,How do I start a Linux system?,test-p0159
+test-0318,How do I start a Linux system?,test-p0159
+test-0319,Officially in how many divisions Uttar Pradesh is divided?,test-p0160
+test-0320,What is the election date in Uttar Pradesh?,test-p0160
+test-0321,How do I apply at Accenture for internship?,test-p0161
+test-0322,How can I do internship in Accenture India?,test-p0161
+test-0323,Is computer science hard?,test-p0162
+test-0324,Is computer science hard?,test-p0162
+test-0325,What are the biggest strengths of The Indian Army?,test-p0163
+test-0326,What are the biggest strengths of The Indian Army?,test-p0163
+test-0327,Why was Ethelred unready?,test-p0164
+test-0328,Who was Ethelred the Unready?,test-p0164
+test-0329,What are some things new employees should know going into their first day at Installed Building Products?,test-p0165
+test-0330,What are some things new employees should know going into their first day at Continental Building Products?,test-p0165
+test-0331,How much of someone's youtube video can I use in my youtube video?,test-p0166
+test-0332,How much of someone's youtube video can I use in my youtube video?,test-p0166
+test-0333,Which football team is stronger: Germany 1990 or Germany 2014?,test-p0167
+test-0334,Which team was stronger: Germany 1990 or Germany 1996?,test-p0167
+test-0335,How can I request my wife to shave her armpits and vagina in a manner that she may not feel bad?,test-p0168
+test-0336,How can I request my wife to shave her armpits and vagina in a manner that she may not feel bad?,test-p0168
+test-0337,Are abortions immoral?,test-p0169
+test-0338,Are abortions immoral?,test-p0169
+test-0339,How can I prepare for PCBM for 11th and 12th class?,test-p0170
+test-0340,What is the advantage of taking PCBM in 11th and 12th?,test-p0170
+test-0341,What happens when you decide to give up?,test-p0171
+test-0342,What happens when you decide not to give up?,test-p0171
+test-0343,"""What is the best reply to """"Sometimes you just have to distance yourself from people. If they care, they’ll notice.""""?""",test-p0172
+test-0344,"Sometimes when I see people, I wonder which place they come from, as in what is their home town. I would like to have a power wherein I can just look at a person's face and say his birth place. What would you like to know just by looking at a person's face?",test-p0172
+test-0345,What is it like to be a data scientist at Amazon?,test-p0173
+test-0346,What's it like to work as a data scientist at Amazon?,test-p0173
+test-0347,"How are data science, big data, and machine learning affecting the field of biomedical engineering?",test-p0174
+test-0348,"How are data science, big data, and machine learning affecting the field of economics?",test-p0174
+test-0349,How can I win a beauty pageant?,test-p0175
+test-0350,How do I win a beauty pageant?,test-p0175
+test-0351,What is it like to be a trophy spouse?,test-p0176
+test-0352,What is it like to be a trophy spouse?,test-p0176
+test-0353,What does love have to do with numbers?,test-p0177
+test-0354,What if you love your numbers?,test-p0177
+test-0355,What is the fee structure of a CFA course in India?,test-p0178
+test-0356,What is the fee structure for a CFA course in India?,test-p0178
+test-0357,How do I uninstall Quora?,test-p0179
+test-0358,How do I uninstall Quora?,test-p0179
+test-0359,How do I get new clients in consulting?,test-p0180
+test-0360,How do I get clients for construction?,test-p0180
+test-0361,Is thinking out of the box really thinking out of the box?,test-p0181
+test-0362,What is thinking out of the box for you?,test-p0181
+test-0363,"Are any special weapons, possibly of the handheld type, made by NASA or any other manufacturer for astronauts to take into space?",test-p0182
+test-0364,Do special operations forces choose weapons for themselves (each SPEC OPS GUY) or are they issued standard weapons?,test-p0182
+test-0365,What is marketing analysis?,test-p0183
+test-0366,What is market analysis?,test-p0183
+test-0367,How much does an Indian airline pilot earn?,test-p0184
+test-0368,How much does an Indian airline pilot earn?,test-p0184
+test-0369,What are the other names of Kanniyakumari?,test-p0185
+test-0370,What are the special names of Kanyakumari?,test-p0185
+test-0371,How do I learn the business of drop shipping?,test-p0186
+test-0372,How do I start a profitable drop shipping business?,test-p0186
+test-0373,How do I solve 3×3×3 Rubik's Cube?,test-p0187
+test-0374,How do I solve a 4*4 Rubik's Cube?,test-p0187
+test-0375,What should I do to make my mom like me?,test-p0188
+test-0376,How do I make my mom like my girlfriend?,test-p0188
+test-0377,What separates the top 10% of startup CEOs from the rest?,test-p0189
+test-0378,What separates the bottom 10% of startup CEOs from the rest?,test-p0189
+test-0379,What is the side effects of liposuction?,test-p0190
+test-0380,What are the side effects of liposuction?,test-p0190
+test-0381,Do anyone have conversion chart of organic chemistry for iit jee?,test-p0191
+test-0382,"Have you ever discovered that you were paying for something that you never wanted, like a life insurance policy?",test-p0191
+test-0383,A processor running at 3 GHz consumes 100 W of dynamic power. How much dynamic power does the processor consume at 4 GHz?,test-p0192
+test-0384,A processor running at 3 GHz consumes 100 W of dynamic power. How much dynamic power does the processor consume at 4 GHz?,test-p0192
+test-0385,What is the most efficient way to transfer money to Brazil?,test-p0193
+test-0386,What is the best way to transfer money or pay bills from Mexico to Indonesia?,test-p0193
+test-0387,What are the best books about lean startups?,test-p0194
+test-0388,What is the best book on lean startups?,test-p0194
+test-0389,"What are good, safe, and cost effective places for a woman to travel alone?",test-p0195
+test-0390,What places can a single woman travel to alone?,test-p0195
+test-0391,How were the monuments in Monument Valley created?,test-p0196
+test-0392,How were the monuments in Monument Valley created?,test-p0196
+test-0393,How can I create a stage name?,test-p0197
+test-0394,How do I create a stage name for myself?,test-p0197
+test-0395,Which one is more authentic: American Chinese food or Japanese Chinese food?,test-p0198
+test-0396,How do I use planning pocker for agile estimate?,test-p0198
+test-0397,Does tobacco naturally contain nicotine?,test-p0199
+test-0398,Does natural tobacco have nicotine?,test-p0199
+test-0399,How do I fix a remote control?,test-p0200
+test-0400,How do you clean a remote control?,test-p0200
+test-0401,Why's playing snooker by myself (with other people playing) on other tables different to playing on a table with just myself?,test-p0201
+test-0402,Why's playing snooker by myself (with other people playing) on other tables different to playing on a table with just myself? Hm,test-p0201
+test-0403,What's the recent news about astronomy?,test-p0202
+test-0404,What are the most recent news in astronomy?,test-p0202
+test-0405,How I should fix my computer while it is showing no boot device found?,test-p0203
+test-0406,How I should fix my computer while it is showing no boot device found?,test-p0203
+test-0407,"Which are top rated institutions for CCNA, CCNP & CCIE as well within Pune only?",test-p0204
+test-0408,"Which are top rated institutions for CCNA, CCNP & CCIE as well within Pune only?",test-p0204
+test-0409,When is the super bowl?,test-p0205
+test-0410,When is the super bowl?,test-p0205
+test-0411,Which is the smallest cell in the world?,test-p0206
+test-0412,Which are smallest sized cells?,test-p0206
+test-0413,Do superheroes grow old?,test-p0207
+test-0414,How do superheroes grow old?,test-p0207
+test-0415,Can an Indian occupy nationality of other country and what loss of that?,test-p0208
+test-0416,If I got other nationality what will done of my Indian nationality?,test-p0208
+test-0417,Can you suggest some recent topics for M tech project in structural engineering?,test-p0209
+test-0418,Can you suggest some recent topics for M tech project in structural engineering?,test-p0209
+test-0419,What is the difference between ancient and modern philosophy?,test-p0210
+test-0420,What is the difference between ancient philosophers and sophists?,test-p0210
+test-0421,Will Obama make a recess appointment to replace Scalia now that Trump has been elected?,test-p0211
+test-0422,Will Obama make a recess appointment to replace Scalia now that Trump has been elected?,test-p0211
+test-0423,What are some tips to train German Shepherd/yellow Lab mix puppies?,test-p0212
+test-0424,What are some tips to train German Shepherd/yellow Lab mix puppies?,test-p0212
+test-0425,I have trouble getting my claim amount form apps daily insurance?,test-p0213
+test-0426,What does honors means in graduation?,test-p0213
+test-0427,What is the best way to kill a mosquito?,test-p0214
+test-0428,What is the best way to kill a mosquito?,test-p0214
+test-0429,Which is the longest bridge in India?,test-p0215
+test-0430,Which will be the longest bridge in India?,test-p0215
+test-0431,What are the consequences of having a blood sugar level of 100?,test-p0216
+test-0432,What are the consequences of having a blood sugar level over 300?,test-p0216
+test-0433,What is zakat used for?,test-p0217
+test-0434,What is zakat used for?,test-p0217
+test-0435,How difficult is it to get into a woman's college as a legacy?,test-p0218
+test-0436,Is it difficult for an NRI to get into Loyola College in Chennai?,test-p0218
+test-0437,What is LinkedIn's business model?,test-p0219
+test-0438,How do Twitter and Linkedin make money?,test-p0219
+test-0439,How much do real hair extensions cost?,test-p0220
+test-0440,How much do real hair extensions cost?,test-p0220
+test-0441,Is there a book you recommend reading before choosing a career in epidemiology?,test-p0221
+test-0442,What's the best book on epidemiology?,test-p0221
+test-0443,What are some major social faux pas to avoid when visiting Spain?,test-p0222
+test-0444,What are some major social faux pas to avoid when visiting Spain?,test-p0222
+test-0445,"""How can I put a tilde(~) over an """"n"""" when typing Spanish on an English keyboard?""",test-p0223
+test-0446,What switch type does the MacBook Pro keyboard use?,test-p0223
+test-0447,How can I find out my family history?,test-p0224
+test-0448,How can I find out my family history?,test-p0224
+test-0449,Which is best portal to sell kids wear?,test-p0225
+test-0450,What are the components for an online business?,test-p0225
+test-0451,Atmospheric Science: How is rainfall measured?,test-p0226
+test-0452,Atmospheric Science: How is rainfall measured?,test-p0226
+test-0453,What is the difference between CSE and software engineering?,test-p0227
+test-0454,"What is the difference between CSE, IT and Software Engineering?",test-p0227
+test-0455,Does every question on Quora get answered?,test-p0228
+test-0456,Can every question be answered on Quora?,test-p0228
+test-0457,Who/what is the best paraphrasing service provider?,test-p0229
+test-0458,Who/what is the best paraphrasing service provider?,test-p0229
+test-0459,Which framework will you choose?,test-p0230
+test-0460,Why to choose framework?,test-p0230
+test-0461,Does mba is difficult?,test-p0231
+test-0462,Is MBA too difficult?,test-p0231
+test-0463,Why is the dark matter being transformed into dark energy?,test-p0232
+test-0464,Does dark matter interact with dark energy?,test-p0232
+test-0465,I am preparing for KVPY's SX stream. I am having PCM subjects in my college. Which subject should I select out of biology and maths for KVPY?,test-p0233
+test-0466,I am preparing for KVPY - SX stream 2015. I am having PCM subjects in my college. Which subject should I select out of biology and maths for KVPY?,test-p0233
+test-0467,What is the difference between UPSC and TNPSC?,test-p0234
+test-0468,What is the difference between a deputy collector selected by TNPSC Group 1 and a collector selected through UPSC?,test-p0234
+test-0469,Is money really the root of all evil?,test-p0235
+test-0470,Is money really the root of all evil?,test-p0235
+test-0471,How did it feel when you met your soulmate?,test-p0236
+test-0472,How did it feel when you met your soulmate?,test-p0236
+test-0473,What is product portfolio?,test-p0237
+test-0474,What is the product portfolio of Amazon?,test-p0237
+test-0475,What's the best book of Nietzsche's to start out with?,test-p0238
+test-0476,What is the best Dave Ramsey book to start out with?,test-p0238
+test-0477,How can I upload pic related to question on Quora?,test-p0239
+test-0478,How can I ask questions by uploading pic on Quora?,test-p0239
+test-0479,"""What was Cilian Murphy doing in """"The Dark Knight""""?""",test-p0240
+test-0480,Is Cilian Murphy there in 'The Dark Knight'?,test-p0240
+test-0481,What agencies can access my income on the IRS?,test-p0241
+test-0482,"Can the IRS share information obtained through a IRS summons with other government agencies? Information like bank statements, etc.",test-p0241
+test-0483,"A girl in my class stares at me, but when I look into her eyes she gets startled and removes her gaze and we do not talk. What should I do?",test-p0242
+test-0484,"A girl in my class stares at me, but when I look into her eyes she gets startled and removes her gaze and we do not talk. What should I do?",test-p0242
+test-0485,What is AMCAT?,test-p0243
+test-0486,What is AMCAT?,test-p0243
+test-0487,What is the expected cut off for CSE 2016?,test-p0244
+test-0488,What is the expected cut off for CSE 2016?,test-p0244
+test-0489,What does the rest of the world think of the U.S military?,test-p0245
+test-0490,What does the rest of the world think of the U.S.A.?,test-p0245
+test-0491,How hard is it to convince your subordinates to follow the decisions that were made on a high level of management? What should be done and how?,test-p0246
+test-0492,How hard is it to convince your subordinates to follow the decisions that were made on a high level of management?,test-p0246
+test-0493,Can the Indian economy overtake the Chinese economy?,test-p0247
+test-0494,Will India ever beat China in terms of development?,test-p0247
+test-0495,Who do you think will win the 2013 Australian Election?,test-p0248
+test-0496,Who do you think will win in the 2013 pakistan election?,test-p0248
+test-0497,Which bands are similar to evanescence?,test-p0249
+test-0498,Which bands are similar to evanescence?,test-p0249
+test-0499,Are there any genuine online poetry competition coming up in India?,test-p0250
+test-0500,What are some online poetry competitions?,test-p0250
+test-0501,Is it worthy to upgrade iOS 10 in 6s?,test-p0251
+test-0502,Is it worthy to upgrade iOS 10 in 6s?,test-p0251
+test-0503,"What happens if an Indian working abroad returns to India in the Q3 of the financial year, will he pay tax in India after having paid tax abroad?",test-p0252
+test-0504,"India: Even after paying taxes and filing ITR, I have an IT notice that my tax is not paid. I have my form 16 with all Challan details. What are the next steps to do to resolve this issue?",test-p0252
+test-0505,Why do you believe your religion and not other's?,test-p0253
+test-0506,Why do you believe your religion and not other's?,test-p0253
+test-0507,What have been Stephen Hawking's contributions to physics?,test-p0254
+test-0508,What has Stephen Hawking achieved in physics?,test-p0254
+test-0509,Why do even mermaids whine?,test-p0255
+test-0510,Why do even mermaids whine?,test-p0255
+test-0511,How do women become prostitutes?,test-p0256
+test-0512,How do women become prostitutes?,test-p0256
+test-0513,What makes a short story a better choice to read than a novel?,test-p0257
+test-0514,What makes a short story different from a novel?,test-p0257
+test-0515,Python: Print wont work says syntax error: invalid syntax?,test-p0258
+test-0516,Does vim natively support Python indentation and syntax highlighting?,test-p0258
+test-0517,Is it good to be a good person in today's world?,test-p0259
+test-0518,Is it bad to be a good person in today's world?,test-p0259
+test-0519,What are some alternatives to FTP Today?,test-p0260
+test-0520,Which are some alternatives to ftptoday ?,test-p0260
+test-0521,How does a hang drum work?,test-p0261
+test-0522,How does a hang drum work?,test-p0261
+test-0523,What are some good resources for learning about distributed computing? Why?,test-p0262
+test-0524,"What are some good papers/resources for UDF/UDA on database, especially distributed database, parallel computing?",test-p0262
+test-0525,Is Marxism practical philosophy?,test-p0263
+test-0526,"""Is Marxism a """"practical philosophy""""?""",test-p0263
+test-0527,Will drilling holes in my catalytic converter make it louder?,test-p0264
+test-0528,Will drilling holes in the catalytic converter make the exhaust louder?,test-p0264
+test-0529,I just cannot control my tears. How can I control my habit of crying over petty issues?,test-p0265
+test-0530,I cry a lot for silly reasons. Almost once in every half hour. My fiance hates that and it makes him go mad. How do I control my tears?,test-p0265
+test-0531,Why does Warren Buffet make money?,test-p0266
+test-0532,How did Warren Buffet make money?,test-p0266
+test-0533,Was it just a one night stand?,test-p0267
+test-0534,How can I find somone to have a gay one night stand with?,test-p0267
+test-0535,How does it feel to meet Rahul Dravid?,test-p0268
+test-0536,What it is like to meet Rahul Dravid in person?,test-p0268
+test-0537,Why don't men get attached by sex?,test-p0269
+test-0538,Why don't men get attached through sex? And women do?,test-p0269
+test-0539,How does a typical day in IIM C pass by?,test-p0270
+test-0540,How does a typical day in IIM A pass by?,test-p0270
+test-0541,"Is my solution to this mathematical brain teaser, proposed by Alon Amit, correct?",test-p0271
+test-0542,"Is my solution to this mathematical brain teaser, originally stated by Alon Amit, correct?",test-p0271
+test-0543,What are the similarities between A. P. J. Abdul Kalam and Swami Vivekananda?,test-p0272
+test-0544,What are the similarities between former president apj abdul kalam and swami vivekananda?,test-p0272
+test-0545,Which is best furniture shop in Delhi?,test-p0273
+test-0546,Where is best shop of furniture in Noida?,test-p0273
+test-0547,What makes a man sexually attractive?,test-p0274
+test-0548,What makes a man sexually attractive to women?,test-p0274
+test-0549,Is weed a better alternative to alcohol?,test-p0275
+test-0550,"What is better, weed or alcohol?",test-p0275
+test-0551,How do I use affirmations?,test-p0276
+test-0552,How can I use affirmations?,test-p0276
+test-0553,Can you tell me about myself just by reading this sentence?,test-p0277
+test-0554,Can you tell me something about myself just by reading this sentence?,test-p0277
+test-0555,How much can a web developer earn from freelancing websites?,test-p0278
+test-0556,How much does an average freelance web developer earn in India?,test-p0278
+test-0557,Why would a LLC prefer to be taxed as a C-Corporation?,test-p0279
+test-0558,Why would a LLC prefer to be taxed as a S-Corporation?,test-p0279
+test-0559,"Who was the better Joker, Jack Nicholson or Heath Ledger?",test-p0280
+test-0560,"Who was the better Joker, Jack Nicholson or Heath Ledger?",test-p0280
+test-0561,How does a man feel when his penis is inside a vagina?,test-p0281
+test-0562,How does a boy feel when he put his penis inside vagina?,test-p0281
+test-0563,What is e-waste?,test-p0282
+test-0564,What does it feel like to waste summer?,test-p0282
+test-0565,What is conductance in chemistry?,test-p0283
+test-0566,What is conductivity?,test-p0283
+test-0567,"Why are all the Hindu mythological characters such as Ram, Raavan, Laxman, Arjun written as Rama, Ravana and so on in English books? Who has mandated the extra 'a'?",test-p0284
+test-0568,"There are many Gods in the Hindu mythology (Ram, Krishna, Balram, etc.) who incarnated as humans for a period of time. What were their last names?",test-p0284
+test-0569,Who are famous Perl Programmers who use Vim/gVim?,test-p0285
+test-0570,Who are some famous programmers who use VIM?,test-p0285
+test-0571,What is the most popular color?,test-p0286
+test-0572,What color is most popular?,test-p0286
+test-0573,Is abortion in india illegal?,test-p0287
+test-0574,Is it illegal to keep dollars in india?,test-p0287
+test-0575,What is the philosophy of logical thinking?,test-p0288
+test-0576,What is the philosophy of thinking?,test-p0288
+test-0577,How do you feel to be a nerd?,test-p0289
+test-0578,How does it feel to have a nerd girlfriend?,test-p0289
+test-0579,What colleges offer bcom (Hons) course in Raipur?,test-p0290
+test-0580,What colleges offer top quality B.Com (Hons) course in Raipur?,test-p0290
+test-0581,What is the difference between SCJP and OCJP certification?,test-p0291
+test-0582,What is difference between OCJP and SCJP Certification?,test-p0291
+test-0583,What should Satoshi Nakamoto do with 'his' Bitcoins?,test-p0292
+test-0584,What has Satoshi Nakamoto done with 'his' Bitcoins?,test-p0292
+test-0585,What is the reason truth of 9/11 attack? Was it really done by Osama bin Laden?,test-p0293
+test-0586,Was Osama Bin Laden really the one responsible for the events of 9/11?,test-p0293
+test-0587,What is the difference between Plateaus and Block mountains?,test-p0294
+test-0588,What is the difference between Plateaus and Block mountains?,test-p0294
+test-0589,What is q carbon?,test-p0295
+test-0590,What is carbon finance?,test-p0295
+test-0591,How do I prepare for ICAI campus placements for shortlisted companies?,test-p0296
+test-0592,How do I prepare for the campus placement of ICAI?,test-p0296
+test-0593,What rice do you use for chinese fried rice?,test-p0297
+test-0594,How do you cook rice like they do in Chinese restaurants?,test-p0297
+test-0595,"How would you deal with a friend in a troubled romantic relationship if, despite constant complaining, they told you it's what they want?",test-p0298
+test-0596,"What would you do if your friends are constantly talking about your friend's boyfriend and even if they consider you still a part of the group, they do however kinda make you feel alone? How do you go make yourself comfortable and really enjoy and have a good time?",test-p0298
+test-0597,Which college is best for MSC zoology?,test-p0299
+test-0598,"Are people who die in space expeditions, buried in sea?",test-p0299
+test-0599,What is the best black and white film for scanning?,test-p0300
+test-0600,What is the best camera for black and white photography?,test-p0300
