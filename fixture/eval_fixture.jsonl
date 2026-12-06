@@ -1,0 +1,10 @@
+{"request_id": "fx-01", "acceptable_prior_ids": [], "pair_id": "fx-p1", "type": "exact", "role": "first"}
+{"request_id": "fx-02", "acceptable_prior_ids": ["fx-01"], "pair_id": "fx-p1", "type": "exact", "role": "second"}
+{"request_id": "fx-03", "acceptable_prior_ids": [], "pair_id": "fx-p2", "type": "paraphrase", "role": "first"}
+{"request_id": "fx-04", "acceptable_prior_ids": ["fx-03"], "pair_id": "fx-p2", "type": "paraphrase", "role": "second"}
+{"request_id": "fx-05", "acceptable_prior_ids": [], "pair_id": "fx-p3", "type": "paraphrase", "role": "first"}
+{"request_id": "fx-06", "acceptable_prior_ids": ["fx-05"], "pair_id": "fx-p3", "type": "paraphrase", "role": "second"}
+{"request_id": "fx-07", "acceptable_prior_ids": [], "pair_id": "fx-p4", "type": "different_hard", "role": "first"}
+{"request_id": "fx-08", "acceptable_prior_ids": [], "pair_id": "fx-p4", "type": "different_hard", "role": "second"}
+{"request_id": "fx-09", "acceptable_prior_ids": [], "pair_id": "fx-p5", "type": "different_easy", "role": "first"}
+{"request_id": "fx-10", "acceptable_prior_ids": [], "pair_id": "fx-p5", "type": "different_easy", "role": "second"}

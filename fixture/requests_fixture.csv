@@ -1,0 +1,11 @@
+request_id,prompt,pair_id
+fx-01,How do I learn Python?,fx-p1
+fx-02,How do I learn Python?,fx-p1
+fx-03,What is the best way to learn Python quickly?,fx-p2
+fx-04,How can I learn Python fast?,fx-p2
+fx-05,Why is the sky blue?,fx-p3
+fx-06,What makes the sky look blue?,fx-p3
+fx-07,How do I lose weight fast?,fx-p4
+fx-08,How do I gain weight fast?,fx-p4
+fx-09,What is the capital of France?,fx-p5
+fx-10,What is the capital of Spain?,fx-p5
