@@ -2,3 +2,6 @@ pandas
 numpy
 matplotlib
 datasets
+
+fastapi
+uvicorn
