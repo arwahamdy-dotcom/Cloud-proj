@@ -1,0 +1,38 @@
+﻿Reset: {'reset': True}
+Config: {'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2', 'embedding_revision': 'c9745ed1d9f207416be6d2e6f8de32d1f16199bf', 'threshold': 0.96, 'answer_model': 'qwen2.5:1.5b', 'semantic_entries': 0}
+
+=== 1. Initial model call (empty cache) ===
+Prompt: What is cloud computing?
+  request_id: demo-001
+  cache_hit: False
+  matched_request_id: None
+  llm_called: True
+  similarity: None
+  prompt_tokens: None
+  completion_tokens: None
+  answer: [STUB ANSWER - not from a real LLM] What is cloud computing?
+  expected: {'cache_hit': False, 'llm_called': True} -> OK
+
+=== 2. Paraphrase hit ===
+Prompt: What's cloud computing?
+  request_id: demo-002
+  cache_hit: True
+  matched_request_id: demo-001
+  llm_called: False
+  similarity: 0.9846559443610127
+  prompt_tokens: None
+  completion_tokens: None
+  answer: [STUB ANSWER - not from a real LLM] What is cloud computing?
+  expected: {'cache_hit': True, 'llm_called': False, 'matched_request_id': 'demo-001'} -> OK
+
+=== 3. Different-intent miss ===
+Prompt: What is edge computing?
+  request_id: demo-003
+  cache_hit: False
+  matched_request_id: None
+  llm_called: True
+  similarity: 0.6345618012658082
+  prompt_tokens: None
+  completion_tokens: None
+  answer: [STUB ANSWER - not from a real LLM] What is edge computing?
+  expected: {'cache_hit': False, 'llm_called': True} -> OK
