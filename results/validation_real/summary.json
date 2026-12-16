@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "eval_file": "E:\\Downloads\\4TH\\Cloud\\work\\Cloud-proj-main\\data\\v1\\eval_val.jsonl",
+    "runs": {
+      "t0.96": "E:\\Downloads\\4TH\\Cloud\\work\\Cloud-proj-main\\logs\\validation_real\\valreal_t096.jsonl"
+    },
+    "dataset_version": "v1",
+    "seed": 42
+  },
+  "metrics": [
+    {
+      "run": "t0.96",
+      "n_expected": 400,
+      "n_returned": 400,
+      "missing": 0,
+      "failed": 0,
+      "scored": 400,
+      "hits": 69,
+      "hit_rate": 0.1725,
+      "correct_hits": 66,
+      "wrong_hits": 3,
+      "wrong_hit_share": 0.043478260869565216,
+      "reusable_requests": 100,
+      "missed_reuse": 34,
+      "reuse_recall": 0.66,
+      "llm_calls": 331,
+      "prompt_tokens": 13862.0,
+      "completion_tokens": 88280.0,
+      "total_tokens": 102142.0,
+      "median_latency_ms": 17443.614999999998,
+      "p95_latency_ms": 54053.94149999995,
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+﻿
+=== threshold 0.70  ->  logs\validation\val_t070.jsonl ===
+python.exe : 
+At line:1 char:440
++ ... =$env:TEMP; & .\.venv\Scripts\python.exe scripts\run_validation.py -- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t070.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.75  ->  logs\validation\val_t075.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t075.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.80  ->  logs\validation\val_t080.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t080.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.85  ->  logs\validation\val_t085.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t085.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.90  ->  logs\validation\val_t090.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t090.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.92  ->  logs\validation\val_t092.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t092.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.95  ->  logs\validation\val_t095.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t095.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.96  ->  logs\validation\val_t096.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t096.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.97  ->  logs\validation\val_t097.jsonl ===
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t097.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0
+
+=== threshold 0.98  ->  logs\validation\val_t098.jsonl ===
+
+## Results
+
+| Metric | t0.70 | t0.75 | t0.80 | t0.85 | t0.90 | t0.92 | t0.95 | t0.96 | t0.97 | t0.98 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Requests scored / expected | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 | 400 / 400 |
+| Missing / failed | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Cache hits | 148 | 134 | 126 | 114 | 95 | 83 | 74 | 69 | 63 | 56 |
+| Hit rate | 37.0% | 33.5% | 31.5% | 28.5% | 23.8% | 20.8% | 18.5% | 17.2% | 15.8% | 14.0% |
+| Correct hits | 99 | 95 | 90 | 87 | 80 | 75 | 70 | 66 | 61 | 55 |
+| Wrong hits | 49 | 39 | 36 | 27 | 15 | 8 | 4 | 3 | 2 | 1 |
+| Wrong hits as share of hits | 33.1% | 29.1% | 28.6% | 23.7% | 15.8% | 9.6% | 5.4% | 4.3% | 3.2% | 1.8% |
+| Reusable requests / missed reuse | 100 / 1 | 100 / 5 | 100 / 10 | 100 / 13 | 100 / 20 | 100 / 25 | 100 / 30 | 100 / 34 | 100 / 39 | 100 / 45 |
+| Reuse recall (correct hits / reusable) | 99.0% | 95.0% | 90.0% | 87.0% | 80.0% | 75.0% | 70.0% | 66.0% | 61.0% | 55.0% |
+| LLM calls | 252 | 266 | 274 | 286 | 305 | 317 | 326 | 331 | 337 | 344 |
+| Prompt tokens | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| Completion tokens | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| Total tokens | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+| Median latency (ms) | 33.6 | 33.8 | 34.3 | 33.4 | 33.2 | 34.2 | 33.7 | 33.5 | 33.7 | 33.1 |
+| p95 latency (ms) | 39.0 | 42.2 | 43.4 | 39.4 | 38.7 | 42.5 | 43.2 | 40.2 | 40.7 | 37.6 |
+
+### Notes / warnings
+- t0.70: 252 LLM-called records have no token counts; token totals are lower bounds
+- t0.75: 266 LLM-called records have no token counts; token totals are lower bounds
+- t0.80: 274 LLM-called records have no token counts; token totals are lower bounds
+- t0.85: 286 LLM-called records have no token counts; token totals are lower bounds
+- t0.90: 305 LLM-called records have no token counts; token totals are lower bounds
+- t0.92: 317 LLM-called records have no token counts; token totals are lower bounds
+- t0.95: 326 LLM-called records have no token counts; token totals are lower bounds
+- t0.96: 331 LLM-called records have no token counts; token totals are lower bounds
+- t0.97: 337 LLM-called records have no token counts; token totals are lower bounds
+- t0.98: 344 LLM-called records have no token counts; token totals are lower bounds
+
+Wrote 400 records to E:\Downloads\4TH\Cloud\work\Cloud-proj-main\logs\validation\val_t098.jsonl (0 failed).
+records 400/400, failed 0, missing 0, duplicates 0

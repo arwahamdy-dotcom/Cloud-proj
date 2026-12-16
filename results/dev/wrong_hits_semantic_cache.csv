@@ -1,0 +1,1 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms

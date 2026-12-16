@@ -1,0 +1,2 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+val-0176,val-p0088,different_hard,second,,Do you think traditional security methods will still be valid? Why? Or Why not?,wrong_hit,True,val-0175,Do you think traditional security methods will still be valid?,0.986346200244174,False,,,,36.26

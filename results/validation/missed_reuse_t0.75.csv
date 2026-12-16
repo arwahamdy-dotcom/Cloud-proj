@@ -1,0 +1,6 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+val-0180,val-p0090,paraphrase,second,val-0179,Why didn't the INA get integrated in the Indian Army after India got its independence?,missed_reuse,False,,,0.7219132222509127,True,,,,31.47
+val-0306,val-p0153,paraphrase,second,val-0305,How does the mind create reality?,missed_reuse,False,,,0.738221889938337,True,,,,29.79
+val-0312,val-p0156,paraphrase,second,val-0311,What are some of the greatest dance movies ever?,missed_reuse,False,,,0.7439212809556406,True,,,,34.48
+val-0334,val-p0167,paraphrase,second,val-0333,When will the Redmi Note 3G be updated to Lollipop?,missed_reuse,False,,,0.7091241369825332,True,,,,36.24
+val-0350,val-p0175,paraphrase,second,val-0349,"How do I find investors, visionaries and mentors for my startup at ideation stage?",missed_reuse,False,,,0.6644500566420742,True,,,,37.25

@@ -1,0 +1,50 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- E:\Downloads\4TH\Cloud\work\Cloud-proj-main\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Downloads\4TH\Cloud\work\Cloud-proj-main
+plugins: anyio-4.13.0
+collecting ... collected 41 items
+
+tests/test_ollama_integration.py::test_real_qwen_miss_then_semantic_hit PASSED [  2%]
+tests/test_semantic_cache.py::test_01_empty_cache_is_a_miss PASSED       [  4%]
+tests/test_semantic_cache.py::test_07_similarity_equal_to_threshold_is_a_hit PASSED [  7%]
+tests/test_semantic_cache.py::test_08_similarity_below_threshold_is_a_miss PASSED [  9%]
+tests/test_semantic_cache.py::test_09_most_similar_entry_is_selected PASSED [ 12%]
+tests/test_semantic_cache.py::test_cosine_similarity_formula PASSED      [ 14%]
+tests/test_semantic_cache.py::test_frozen_config_matches_code_default PASSED [ 17%]
+tests/test_semantic_cache.py::test_22_invalid_threshold_is_rejected[abc] PASSED [ 19%]
+tests/test_semantic_cache.py::test_22_invalid_threshold_is_rejected[0] PASSED [ 21%]
+tests/test_semantic_cache.py::test_22_invalid_threshold_is_rejected[-0.2] PASSED [ 24%]
+tests/test_semantic_cache.py::test_22_invalid_threshold_is_rejected[1.5] PASSED [ 26%]
+tests/test_semantic_cache.py::test_22_invalid_threshold_is_rejected[nan] PASSED [ 29%]
+tests/test_semantic_cache.py::test_22_valid_and_default_threshold PASSED [ 31%]
+tests/test_semantic_cache.py::test_22_threshold_is_read_from_environment PASSED [ 34%]
+tests/test_semantic_cache.py::test_02_first_request_calls_llm_and_stores PASSED [ 36%]
+tests/test_semantic_cache.py::test_10_11_12_hit_returns_stored_answer_and_source_id_without_llm PASSED [ 39%]
+tests/test_semantic_cache.py::test_08_below_threshold_through_api_is_a_miss PASSED [ 41%]
+tests/test_semantic_cache.py::test_07_equal_to_threshold_through_api_is_a_hit PASSED [ 43%]
+tests/test_semantic_cache.py::test_09_best_of_several_through_api PASSED [ 46%]
+tests/test_semantic_cache.py::test_14_reset_removes_semantic_entries_and_next_request_calls_llm PASSED [ 48%]
+tests/test_semantic_cache.py::test_14_reset_also_clears_exact_cache PASSED [ 51%]
+tests/test_semantic_cache.py::test_15_empty_or_blank_input_is_rejected_and_not_cached[-r1] PASSED [ 53%]
+tests/test_semantic_cache.py::test_15_empty_or_blank_input_is_rejected_and_not_cached[   -r1] PASSED [ 56%]
+tests/test_semantic_cache.py::test_15_empty_or_blank_input_is_rejected_and_not_cached[hello-] PASSED [ 58%]
+tests/test_semantic_cache.py::test_15_empty_or_blank_input_is_rejected_and_not_cached[hello-  ] PASSED [ 60%]
+tests/test_semantic_cache.py::test_15_missing_field_and_bad_mode_are_rejected PASSED [ 63%]
+tests/test_semantic_cache.py::test_16_llm_failure_is_reported_and_not_cached PASSED [ 65%]
+tests/test_semantic_cache.py::test_16_empty_or_invalid_llm_answer_is_not_cached[bad_reply0] PASSED [ 68%]
+tests/test_semantic_cache.py::test_16_empty_or_invalid_llm_answer_is_not_cached[bad_reply1] PASSED [ 70%]
+tests/test_semantic_cache.py::test_16_empty_or_invalid_llm_answer_is_not_cached[bad_reply2] PASSED [ 73%]
+tests/test_semantic_cache.py::test_16_empty_or_invalid_llm_answer_is_not_cached[bad_reply3] PASSED [ 75%]
+tests/test_semantic_cache.py::test_embedding_failure_is_reported_and_not_cached PASSED [ 78%]
+tests/test_semantic_cache.py::test_17_no_cache_baseline_still_calls_llm_every_time PASSED [ 80%]
+tests/test_semantic_cache.py::test_18_exact_match_baseline_still_works PASSED [ 82%]
+tests/test_semantic_cache.py::test_03_identical_repeat_is_a_hit_real_embeddings PASSED [ 85%]
+tests/test_semantic_cache.py::test_04_paraphrase_can_hit_real_embeddings PASSED [ 87%]
+tests/test_semantic_cache.py::test_05_different_intent_is_a_miss_real_embeddings PASSED [ 90%]
+tests/test_semantic_cache.py::test_06_similar_wording_different_meaning_follows_threshold PASSED [ 92%]
+tests/test_semantic_cache.py::test_19_20_21_runner_semantic_mode_logs_similarity_and_scorer_reads_it PASSED [ 95%]
+tests/test_semantic_cache.py::test_runner_resets_cache_between_pairs PASSED [ 97%]
+tests/test_semantic_cache.py::test_runner_still_supports_baseline_modes PASSED [100%]
+
+============================= 41 passed in 26.60s =============================

@@ -1,0 +1,6 @@
+INFO:     127.0.0.1:58696 - "GET /semantic/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58697 - "POST /cache/reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58698 - "GET /semantic/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58699 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58705 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58706 - "POST /ask HTTP/1.1" 200 OK

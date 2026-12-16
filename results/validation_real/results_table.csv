@@ -1,0 +1,2 @@
+run,n_expected,n_returned,missing,failed,scored,hits,hit_rate,correct_hits,wrong_hits,wrong_hit_share,reusable_requests,missed_reuse,reuse_recall,llm_calls,prompt_tokens,completion_tokens,total_tokens,median_latency_ms,p95_latency_ms
+t0.96,400,400,0,0,400,69,0.1725,66,3,0.043478260869565216,100,34,0.66,331,13862.0,88280.0,102142.0,17443.614999999998,54053.94149999995
