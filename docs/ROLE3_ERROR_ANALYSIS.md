@@ -1,8 +1,8 @@
 # Role 3 - Error analysis
 
-**Data analysed:** VALIDATION workload v1 (400 requests) - NOT the held-out test  
+**Data analysed:** VALIDATION workload (requests_val.csv, 400 requests), real Qwen answers, local run (not AWS, not held-out)  
 **Frozen threshold used:** 0.96 (cache hit when similarity >= threshold)  
-**Source file:** `results/validation/per_request_t0.96.csv`
+**Source file:** `results/validation_real/per_request_t0.96.csv`
 
 > **STATUS: validation-based analysis.** The held-out test run on AWS has NOT been executed yet, so this file does not contain held-out results. After the final run, regenerate it with the command in the docstring of `scripts/error_analysis.py` using `results/final/per_request_semantic_cache.csv`.
 
@@ -30,6 +30,7 @@ Showing 3 of 16 (spread from lowest to highest similarity).
 - **Expected behaviour:** reuse the answer of `val-0139`
 - **Actual behaviour:** HIT on `val-0139`
 - **Similarity score:** 0.9610  |  **Frozen threshold:** 0.96
+- **Reused answer (first 200 chars):** 'Maximizing profit in business involves several key strategies:\n\n1. **Product Quality and Innovation:** Invest in quality products and continuously innovate to stay ahead of competitors. This ensures c'
 - **Explanation:** The two questions mean the same thing and the embedding similarity is at or above the threshold.
 
 ### `val-0289` -> `val-0290`  (pair `val-p0145`, type `paraphrase`)
@@ -38,6 +39,7 @@ Showing 3 of 16 (spread from lowest to highest similarity).
 - **Expected behaviour:** reuse the answer of `val-0289`
 - **Actual behaviour:** HIT on `val-0289`
 - **Similarity score:** 0.9758  |  **Frozen threshold:** 0.96
+- **Reused answer (first 200 chars):** "As an AI language model, I don't have personal experience in the job market, but I can offer some general tips on how to ensure a job is done right.\n\n1. Break the job down into smaller, manageable tas"
 - **Explanation:** The two questions mean the same thing and the embedding similarity is at or above the threshold.
 
 ### `val-0131` -> `val-0132`  (pair `val-p0066`, type `paraphrase`)
@@ -46,6 +48,7 @@ Showing 3 of 16 (spread from lowest to highest similarity).
 - **Expected behaviour:** reuse the answer of `val-0131`
 - **Actual behaviour:** HIT on `val-0131`
 - **Similarity score:** 0.9901  |  **Frozen threshold:** 0.96
+- **Reused answer (first 200 chars):** 'Regaining your passion for drawing can be a challenging but rewarding journey. Here are some strategies you can try to get back into the drawing habit:\n\n1. **Set a Specific Drawing Goal**: Decide what'
 - **Explanation:** The two questions mean the same thing and the embedding similarity is at or above the threshold.
 
 ## Wrong hits
@@ -60,6 +63,7 @@ Showing 3 of 3 (spread from lowest to highest similarity).
 - **Expected behaviour:** do NOT reuse (acceptable prior IDs: none) - call the LLM
 - **Actual behaviour:** HIT on `val-0353`
 - **Similarity score:** 0.9620  |  **Frozen threshold:** 0.96
+- **Reused answer (first 200 chars):** 'Hinduism, being an ancient, diverse, and time-honored religion with a rich history, is a complex system that has evolved over centuries. Therefore, attempting to "reform" Hinduism is not only impracti'
 - **Explanation:** The wording and topic are close, so the embedding similarity reached the threshold, but the intent differs. The embedding model cannot tell this difference well.
 
 ### `val-0189` -> `val-0190`  (pair `val-p0095`, type `different_hard`)
@@ -68,6 +72,7 @@ Showing 3 of 3 (spread from lowest to highest similarity).
 - **Expected behaviour:** do NOT reuse (acceptable prior IDs: none) - call the LLM
 - **Actual behaviour:** HIT on `val-0189`
 - **Similarity score:** 0.9715  |  **Frozen threshold:** 0.96
+- **Reused answer (first 200 chars):** 'The minimum Graduate-level gate cut-off marks for joining the public sector units (PSUs) in India can vary widely depending on the specific field, the level of education, and the specific PSU. General'
 - **Explanation:** The wording and topic are close, so the embedding similarity reached the threshold, but the intent differs. The embedding model cannot tell this difference well.
 
 ### `val-0175` -> `val-0176`  (pair `val-p0088`, type `different_hard`)
@@ -76,6 +81,7 @@ Showing 3 of 3 (spread from lowest to highest similarity).
 - **Expected behaviour:** do NOT reuse (acceptable prior IDs: none) - call the LLM
 - **Actual behaviour:** HIT on `val-0175`
 - **Similarity score:** 0.9863  |  **Frozen threshold:** 0.96
+- **Reused answer (first 200 chars):** "As an AI language model, I don't have personal opinions or beliefs. However, I can provide some information based on the current trends and research.\n\nTraditional security methods, such as firewalls, "
 - **Explanation:** The wording and topic are close, so the embedding similarity reached the threshold, but the intent differs. The embedding model cannot tell this difference well.
 
 ## Missed paraphrases
@@ -140,4 +146,4 @@ Showing 3 of 97 (spread from lowest to highest similarity).
 
 ## Answer-quality review
 
-This file was generated from the stub-LLM sweep logs, so it contains no answers. Real answers exist for threshold 0.96 in `logs/validation_real/valreal_t096.answers.jsonl`; a small manual look at the 3 wrong hits is in section 15 of `ROLE3_REPORT.md` (not a systematic answer-quality evaluation). For the final held-out run, review a small sample of reused answers by hand and record whether the reused answer actually fits the new question.
+Answer snippets are shown above for hits. Judge by hand whether each reused answer fits the new question.

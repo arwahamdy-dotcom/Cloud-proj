@@ -1,0 +1,29 @@
+== A. happy path (fake LLM, fake aws)
+  PASS: exit code 0
+  PASS: log written
+  PASS: metadata written
+  PASS: two S3 uploads
+  PASS: log has 24 records
+== B. refuses to overwrite an existing log
+  PASS: exit code not 0
+  PASS: no upload
+== C. backend stops during start-up
+  PASS: exit code not 0
+  PASS: no log, no metadata
+  PASS: no upload
+== D. backend alive but never ready
+  PASS: exit code not 0
+  PASS: message says not ready
+  PASS: no upload
+== E. backend uses another threshold than the config
+  PASS: exit code not 0
+  PASS: message names the config mismatch
+  PASS: no log, no metadata
+  PASS: no upload
+== F. runner reports failed requests (real app, Ollama NOT running -> HTTP 502)
+  PASS: exit code not 0
+  PASS: message says failed requests
+  PASS: no metadata
+  PASS: no upload
+
+Result: 21 passed, 0 failed (temp files in /tmp/tmp.AipLBuOYLT)

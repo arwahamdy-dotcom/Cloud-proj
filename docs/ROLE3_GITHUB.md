@@ -12,7 +12,7 @@ git checkout -b role3-semantic-cache
 1. **Role 3: semantic cache module and API mode** - `semantic_cache.py`, `app.py`, reset integration, `requirements.txt`.
 2. **Role 3: runner support and tests** - `scripts/run_dev.py` (`semantic_cache`, `similarity`), `tests/`.
 3. **Role 3: threshold validation and frozen threshold** - `scripts/run_validation.py`, `logs/validation/`, `results/validation/`, `config/semantic_config.json` (Role 1 to review).
-4. **Role 3: final AWS semantic run** - blocked by EC2 access and the final test-file decision (400 vs 600 rows).
+4. **Role 3: final AWS semantic run** - blocked by EC2 access (final file: `requests_test.csv`, 600 rows).
 5. **Role 3: report, demo, error analysis, docs** - `docs/ROLE3_*.md`.
 
 ## Commits (suggested, focused)
@@ -36,12 +36,12 @@ git push -u origin role3-semantic-cache
 
 **Test commands and evidence:**
 ```
-python -m pytest tests -v -rs        # 41 passed, 0 skipped (with Ollama + qwen2.5:1.5b running)
+python -m pytest tests -v -rs        # 44 passed, 0 skipped (with Ollama + qwen2.5:1.5b running)
 python fixture/test_score.py         # fixture test passed
 python scripts/run_validation.py --llm stub   # 10 x 400 records, 0 failed
 ```
 Evidence: `logs/pytest_role3_verbose.txt`, `results/validation/threshold_comparison.md`.
 
-**Known limits (please read):** the 10-threshold sweep used a stub LLM (decisions valid) and 0.96 was re-run with real Qwen on all 400 validation requests (local, not AWS); final AWS run not executed; Role 1 must confirm the threshold; dataset size question (400 vs 600) open.
+**Known limits (please read):** the 10-threshold sweep used a stub LLM (decisions valid) and 0.96 was re-run with real Qwen on all 400 validation requests (local, not AWS); final AWS run not executed; Role 1 must confirm the threshold; final test file is `requests_test.csv` (600 rows).
 
 **Reviewers requested:** Role 1 (threshold and logs), Role 2 (API and runner), Role 4 (dependencies and startup).

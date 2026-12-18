@@ -190,11 +190,11 @@ Success: JSON with `"threshold": 0.96` and the answer model.
 
 ## 11. Final semantic run on AWS (Linux, on EC2) - NOT executed yet
 
-Prerequisites: the team agreed which test CSV is final (see the dataset discrepancy in `docs/ROLE3_TRACEABILITY.md`), Role 2 uses the same file, same commit, same instance, Ollama/Qwen works.
+Prerequisites: the final file is `data/v1/requests_test.csv` (600 requests; decision recorded in `docs/ROLE3_TRACEABILITY.md` section 2), Role 2 uses the same file, same commit, same instance, Ollama/Qwen works. The output files must not exist yet (the script refuses to overwrite old evidence; move them first).
 ```bash
 bash scripts/run_final_semantic.sh <aws-region> <instance-type> s3://<bucket>/<path>/semantic_cache.jsonl
 ```
-(the S3 argument is optional). It starts the backend, runs the shared runner on `data/v1/requests_test.csv`, writes `logs/semantic_cache.jsonl` and `logs/semantic_cache_metadata.json`, and uploads if an S3 path was given. Success: `Wrote N records ... (0 failed)`. If it fails: `logs_uvicorn_semantic.txt` has the server messages; "Could not get a response from Ollama" -> Ollama/Qwen is not running on EC2.
+(the S3 argument is optional). It starts the backend, runs the shared runner on `data/v1/requests_test.csv`, writes `logs/semantic_cache.jsonl` and `logs/semantic_cache_metadata.json`, and uploads if an S3 path was given. Before the run it checks (through `scripts/check_semantic_info.py`) that the backend really loaded the frozen embedding model, the pinned revision `c9745ed1d9f207416be6d2e6f8de32d1f16199bf` and threshold 0.96; if not, it stops. It also stops with a non-zero exit code, writes no metadata and uploads nothing if the backend is not ready, any request failed, or the log is not complete (600 records, no failed/missing/duplicate ids, workload order). Success: `Wrote 600 records ... (0 failed)` and then `Done.`. If it fails: `logs/uvicorn_semantic.txt` has the server messages; "Could not get a response from Ollama" -> Ollama/Qwen is not running on EC2. To rehearse the script itself without AWS: `bash tests/dry_run_final_script.sh` (24 dev requests, fake LLM, fake `aws`; its numbers are not results).
 Then score and analyse (laptop or EC2):
 ```bash
 python scripts/score.py --eval data/v1/eval_test.jsonl --requests data/v1/requests_test.csv --manifest data/v1/manifest.json --run semantic_cache=logs/semantic_cache.jsonl --out results/final_semantic_only

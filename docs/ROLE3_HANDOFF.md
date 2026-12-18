@@ -10,7 +10,7 @@ Status in one line: semantic mode is implemented and tested; the 10-threshold va
 * Examples of wrong hits and missed paraphrases (validation-based): `docs/ROLE3_ERROR_ANALYSIS.md`; full lists `results/validation/wrong_hits_t0.96.csv`, `missed_reuse_t0.96.csv`.
 * Final semantic log and metadata: **not yet produced** (will be `logs/semantic_cache.jsonl`, `logs/semantic_cache_metadata.json`).
 * Log format: your agreed fields plus `similarity` (null in baseline modes and when the cache was empty). Note: validation logs have `prompt_tokens`/`completion_tokens` null (stub LLM); do not report their latency.
-* Please decide which test file is final: the plan says 400 requests but `data/v1/requests_test.csv` has 600 (the 400-request file is `requests_val.csv`, which must not be used as the test).
+* Final test file: `data/v1/requests_test.csv` (600 requests), as requested in the PR #3 review and as Role 2 already uses; the 400-request file is `requests_val.csv`, which must not be used as the test. Please make sure the report says so (the plan text mentions 400).
 
 ## For Role 2 (Backend and Baselines)
 * API contract: `POST /ask` now accepts `mode: semantic_cache`; response adds `similarity` (semantic only). Baseline responses and code paths are unchanged. New `GET /semantic/info`.
