@@ -38,6 +38,8 @@ def main():
     parser.add_argument("--s3-uri", default=None)
     parser.add_argument("--git-commit", default=None, help="Use if git is not installed on this machine")
     parser.add_argument("--generation-settings", default="Ollama defaults (no overrides set in app.py); same as the baselines")
+    parser.add_argument("--allow-incomplete", action="store_true",
+                        help="Write metadata even if the log has failed/missing records (never use for the final run)")
     parser.add_argument("--out", required=True)
     args = parser.parse_args()
 
@@ -45,6 +47,22 @@ def main():
     with workload.open(newline="", encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
     checks = check_log(args.log, rows)
+
+    # A final run is only valid if every expected request has exactly one successful record,
+    # in workload order. If not, no metadata file is written (the shell script then stops).
+    problems = []
+    if checks["records_in_log"] != checks["expected_requests"]:
+        problems.append(f"{checks['records_in_log']} records in the log, {checks['expected_requests']} expected")
+    if checks["failed_requests"]:
+        problems.append(f"{checks['failed_requests']} failed requests")
+    if checks["missing_request_ids"]:
+        problems.append(f"{len(checks['missing_request_ids'])} missing request ids")
+    if checks["duplicate_request_ids"]:
+        problems.append(f"{len(checks['duplicate_request_ids'])} duplicate request ids")
+    if not checks["same_order_as_workload"]:
+        problems.append("records are not in workload order")
+    if problems and not args.allow_incomplete:
+        raise SystemExit("Refusing to write metadata, the run is not complete: " + "; ".join(problems))
 
     # Ask the running backend which configuration it really used.
     try:

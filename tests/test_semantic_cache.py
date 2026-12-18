@@ -116,6 +116,43 @@ def test_frozen_config_matches_code_default():
     assert config["embedding_model"] == semantic_cache.EMBEDDING_MODEL
 
 
+def test_pinned_revision_matches_config_and_is_the_default():
+    config = json.loads((ROOT / "config" / "semantic_config.json").read_text())
+    assert semantic_cache.PINNED_REVISION == config["embedding_revision"]
+    # Without the EMBEDDING_REVISION environment variable the pinned revision is used.
+    import os
+    if not os.getenv("EMBEDDING_REVISION"):
+        assert semantic_cache.EMBEDDING_REVISION == config["embedding_revision"]
+
+
+def test_loaded_model_revision_is_the_configured_one(client):
+    """The revision really loaded (not only requested) must equal the frozen config."""
+    config = json.loads((ROOT / "config" / "semantic_config.json").read_text())
+    info = client.get("/semantic/info").json()
+    assert info["embedding_revision"] == config["embedding_revision"]
+    assert info["embedding_revision_requested"] == semantic_cache.EMBEDDING_REVISION
+
+
+def test_metadata_script_refuses_an_incomplete_log(tmp_path):
+    """make_run_metadata.py must not write metadata when a record failed or is missing."""
+    workload = ROOT / "data" / "v1" / "requests_dev.csv"
+    import csv
+    rows = list(csv.DictReader(workload.open(newline="", encoding="utf-8-sig")))
+    log = tmp_path / "log.jsonl"
+    records = [{"request_id": r["request_id"], "error": ""} for r in rows[:-1]]  # last one missing
+    records[0]["error"] = "HTTP 502"                                               # and one failed
+    log.write_text("\n".join(json.dumps(r) for r in records) + "\n", encoding="utf-8")
+    out = tmp_path / "meta.json"
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "make_run_metadata.py"), "--log", str(log),
+         "--workload", str(workload), "--eval", "data/v1/eval_dev.jsonl", "--out", str(out)],
+        capture_output=True, text=True, timeout=60,
+    )
+    assert result.returncode != 0
+    assert "not complete" in (result.stderr + result.stdout)
+    assert not out.exists()
+
+
 @pytest.mark.parametrize("bad", ["abc", "0", "-0.2", "1.5", "nan"])
 def test_22_invalid_threshold_is_rejected(bad):
     with pytest.raises(ValueError):

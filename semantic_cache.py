@@ -24,8 +24,13 @@ import numpy as np
 # ---------------------------------------------------------------------------
 # Embedding model used for ALL experiments (validation and final test).
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
-# Optional: pin an exact Hugging Face revision (commit hash). Empty = default.
-EMBEDDING_REVISION = os.getenv("EMBEDDING_REVISION", "").strip() or None
+# The exact Hugging Face revision (commit hash) used for validation and the final run.
+# It is the default, so a run can never silently load a different revision.
+# A test checks that this value matches config/semantic_config.json.
+PINNED_REVISION = "c9745ed1d9f207416be6d2e6f8de32d1f16199bf"
+# Set EMBEDDING_REVISION only to deliberately override the pinned value (then
+# scripts/run_final_semantic.sh refuses to run because it checks the config).
+EMBEDDING_REVISION = os.getenv("EMBEDDING_REVISION", "").strip() or PINNED_REVISION
 
 # Used only when SEMANTIC_THRESHOLD is not set. This is the threshold FROZEN
 # after validation (see config/semantic_config.json and docs/ROLE3_README.md).

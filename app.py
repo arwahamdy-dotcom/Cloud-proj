@@ -69,7 +69,8 @@ def semantic_info():
     """Configuration currently used by semantic_cache (handy for run metadata)."""
     return {
         "embedding_model": semantic_cache.EMBEDDING_MODEL,
-        "embedding_revision": semantic_cache.model_revision(),
+        "embedding_revision": semantic_cache.model_revision(),  # what was really loaded
+        "embedding_revision_requested": semantic_cache.EMBEDDING_REVISION,  # what was asked for
         "threshold": SEMANTIC_THRESHOLD,
         "answer_model": OLLAMA_MODEL,
         "semantic_entries": len(semantic_store),
