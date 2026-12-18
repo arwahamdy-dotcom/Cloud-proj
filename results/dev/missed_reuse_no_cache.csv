@@ -1,0 +1,7 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+dev-0008,dev-p0004,paraphrase,second,dev-0007,Do young scientists like playing video games?,missed_reuse,False,,,,True,,,,26.34
+dev-0010,dev-p0005,exact,second,dev-0009,How do I promote my online business?,missed_reuse,False,,,,True,,,,12.37
+dev-0012,dev-p0006,paraphrase,second,dev-0011,How can we deal with bad people?,missed_reuse,False,,,,True,,,,12.71
+dev-0018,dev-p0009,exact,second,dev-0017,How was your first masturbation experience? When was it?,missed_reuse,False,,,,True,,,,11.74
+dev-0020,dev-p0010,exact,second,dev-0019,Why are some Japanese TV shows so bizarre?,missed_reuse,False,,,,True,,,,31.42
+dev-0024,dev-p0012,paraphrase,second,dev-0023,What are some of your favorite programming tools?,missed_reuse,False,,,,True,,,,31.43

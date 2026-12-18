@@ -1,0 +1,4 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+dev-0006,dev-p0003,different_easy,second,,What are the best chat sites?,wrong_hit,True,dev-0005,What's the cheapest chat site?,0.8034638657071558,False,,,,27.69
+dev-0016,dev-p0008,different_hard,second,,"Which blind spots does the Islam have or propagate, project, propel and propaganda for/towards the Dalits?",wrong_hit,True,dev-0015,"Which blind spots does the pseudoscience have or propagate, project, propel and propaganda for/towards the Dalits?",0.8225272233312969,False,,,,33.61
+dev-0022,dev-p0011,different_hard,second,,What is it like to live in New York?,wrong_hit,True,dev-0021,What's it like to live in the Five Towns of New York?,0.8964737368902368,False,,,,32.64

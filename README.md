@@ -11,6 +11,9 @@ Everything below runs on a laptop; no AWS needed except the S3 upload.
 | `fixture/` | 10-request fixture + synthetic logs; `python fixture/test_score.py` proves the scorer |
 | `docs/REPORT_SECTIONS.md` | Draft "Dataset" and "Evaluation Methods" sections |
 
+## Role 3 (Semantic cache and validation)
+`semantic_cache.py`, the `semantic_cache` mode in `app.py` / `scripts/run_dev.py`, `tests/`, `config/semantic_config.json`, and the validation scripts are described in `docs/ROLE3_README.md`. Run `python -m pytest tests -v` for the Role 3 tests.
+
 ## Step by step
 1. `pip install -r requirements.txt`
 2. Build data (downloads GLUE QQP, ~1 min): `python scripts/build_workloads.py --version v1 --seed 42 --out data/v1`

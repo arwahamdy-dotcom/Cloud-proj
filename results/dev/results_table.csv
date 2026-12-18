@@ -1,0 +1,4 @@
+run,n_expected,n_returned,missing,failed,scored,hits,hit_rate,correct_hits,wrong_hits,wrong_hit_share,reusable_requests,missed_reuse,reuse_recall,llm_calls,prompt_tokens,completion_tokens,total_tokens,median_latency_ms,p95_latency_ms
+no_cache,24,24,0,0,24,0,0.0,0,0,,6,6,0.0,24,,,,28.375,35.806
+exact_match,24,24,0,0,24,3,0.125,3,0,0.0,6,3,0.5,21,,,,31.845,38.2195
+semantic_cache,24,24,0,0,24,4,0.16666666666666666,4,0,0.0,6,2,0.6666666666666666,20,,,,32.39,38.146499999999996

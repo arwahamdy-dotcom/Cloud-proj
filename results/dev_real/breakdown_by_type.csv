@@ -1,0 +1,13 @@
+type,run,correct_miss,missed_reuse,correct_hit
+different_easy,no_cache,6,0,
+different_hard,no_cache,6,0,
+exact,no_cache,3,3,
+paraphrase,no_cache,3,3,
+different_easy,exact_match,6,0,0.0
+different_hard,exact_match,6,0,0.0
+exact,exact_match,3,0,3.0
+paraphrase,exact_match,3,3,0.0
+different_easy,semantic_cache,6,0,0.0
+different_hard,semantic_cache,6,0,0.0
+exact,semantic_cache,3,0,3.0
+paraphrase,semantic_cache,3,2,1.0

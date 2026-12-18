@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "eval_file": "data\\v1\\eval_dev.jsonl",
+    "runs": {
+      "no_cache": "logs/dev/dev_no_cache.jsonl",
+      "exact_match": "logs/dev/dev_exact_match.jsonl",
+      "semantic_cache": "logs/dev/dev_semantic_cache.jsonl"
+    },
+    "dataset_version": "v1",
+    "seed": 42
+  },
+  "metrics": [
+    {
+      "run": "no_cache",
+      "n_expected": 24,
+      "n_returned": 24,
+      "missing": 0,
+      "failed": 0,
+      "scored": 24,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "correct_hits": 0,
+      "wrong_hits": 0,
+      "wrong_hit_share": null,
+      "reusable_requests": 6,
+      "missed_reuse": 6,
+      "reuse_recall": 0.0,
+      "llm_calls": 24,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null,
+      "median_latency_ms": 28.375,
+      "p95_latency_ms": 35.806,
+      "notes": [
+        "24 LLM-called records have no token counts; token totals are lower bounds"
+      ]
+    },
+    {
+      "run": "exact_match",
+      "n_expected": 24,
+      "n_returned": 24,
+      "missing": 0,
+      "failed": 0,
+      "scored": 24,
+      "hits": 3,
+      "hit_rate": 0.125,
+      "correct_hits": 3,
+      "wrong_hits": 0,
+      "wrong_hit_share": 0.0,
+      "reusable_requests": 6,
+      "missed_reuse": 3,
+      "reuse_recall": 0.5,
+      "llm_calls": 21,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null,
+      "median_latency_ms": 31.845,
+      "p95_latency_ms": 38.2195,
+      "notes": [
+        "21 LLM-called records have no token counts; token totals are lower bounds"
+      ]
+    },
+    {
+      "run": "semantic_cache",
+      "n_expected": 24,
+      "n_returned": 24,
+      "missing": 0,
+      "failed": 0,
+      "scored": 24,
+      "hits": 4,
+      "hit_rate": 0.16666666666666666,
+      "correct_hits": 4,
+      "wrong_hits": 0,
+      "wrong_hit_share": 0.0,
+      "reusable_requests": 6,
+      "missed_reuse": 2,
+      "reuse_recall": 0.6666666666666666,
+      "llm_calls": 20,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null,
+      "median_latency_ms": 32.39,
+      "p95_latency_ms": 38.146499999999996,
+      "notes": [
+        "20 LLM-called records have no token counts; token totals are lower bounds"
+      ]
+    }
+  ]
+}

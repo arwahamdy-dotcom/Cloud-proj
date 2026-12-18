@@ -1,0 +1,11 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+val-0162,val-p0081,paraphrase,second,val-0161,What is data processing?,missed_reuse,False,,,0.7992169351466252,True,,,,33.37
+val-0180,val-p0090,paraphrase,second,val-0179,Why didn't the INA get integrated in the Indian Army after India got its independence?,missed_reuse,False,,,0.7219132222509127,True,,,,33.25
+val-0192,val-p0096,paraphrase,second,val-0191,"""What does the statement """"You are the all singing, all dancing crap of the world."""" from the movie Fight Club mean?""",missed_reuse,False,,,0.7653922301954664,True,,,,41.25
+val-0306,val-p0153,paraphrase,second,val-0305,How does the mind create reality?,missed_reuse,False,,,0.738221889938337,True,,,,36.93
+val-0312,val-p0156,paraphrase,second,val-0311,What are some of the greatest dance movies ever?,missed_reuse,False,,,0.7439212809556406,True,,,,33.87
+val-0324,val-p0162,paraphrase,second,val-0323,Do hostel rooms in IIT Kanpur have an attached washroom?,missed_reuse,False,,,0.7658149110114819,True,,,,32.02
+val-0334,val-p0167,paraphrase,second,val-0333,When will the Redmi Note 3G be updated to Lollipop?,missed_reuse,False,,,0.7091241369825332,True,,,,32.21
+val-0340,val-p0170,paraphrase,second,val-0339,What are some times Gandalf as been completely wrong?,missed_reuse,False,,,0.7843705047770665,True,,,,33.29
+val-0350,val-p0175,paraphrase,second,val-0349,"How do I find investors, visionaries and mentors for my startup at ideation stage?",missed_reuse,False,,,0.6644500566420742,True,,,,38.2
+val-0382,val-p0191,paraphrase,second,val-0381,"Is it better to be above average at everything, or a master at a few things and below average at the rest?",missed_reuse,False,,,0.7691311765728664,True,,,,36.16

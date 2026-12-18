@@ -1,0 +1,17 @@
+{
+  "status": "frozen by Role 3 on validation results only; awaiting Role 1 review (Role 1 has not confirmed yet)",
+  "frozen_on": "2026-12-12",
+  "semantic_threshold": 0.96,
+  "hit_rule": "cache hit when cosine similarity >= semantic_threshold",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "validation_dataset": {"version": "v1", "file": "data/v1/requests_val.csv", "sha256": "d6077dc2f0ebd99b2b187801cc44fd3e76964150ec12646ad636e37bf80823d1", "eval_file": "data/v1/eval_val.jsonl", "requests": 400},
+  "candidate_thresholds_tested": [0.70, 0.75, 0.80, 0.85, 0.90, 0.92, 0.95, 0.96, 0.97, 0.98],
+  "note_on_candidates": "0.70-0.95 (except 0.92) were the planned candidates. 0.92, 0.96, 0.97 and 0.98 were added after seeing the first results because no planned candidate satisfied the wrong-hit limit. All on validation data only.",
+  "selection_rule": "Lowest-risk rule that still reuses answers: keep thresholds whose wrong hits are <= 5% of hits, then choose the one with the most correct hits.",
+  "validation_result_at_threshold": {"hits": 69, "correct_hits": 66, "wrong_hits": 3, "wrong_hit_share": 0.0435, "hit_rate": 0.1725, "reuse_recall": 0.66, "missed_paraphrases": 34, "missed_exact_repeats": 0, "llm_calls": 331},
+  "validation_llm_backend": "STUB (decisions valid; latency/tokens not valid)",
+  "package_versions": {"fastapi": "0.168.0", "uvicorn": "0.56.0", "sentence-transformers": "5.5.1", "torch": "2.12.0", "numpy": "2.4.4", "pandas": "3.0.2", "transformers": "5.9.0"},
+  "full_table": "results/validation/threshold_comparison.md",
+  "heldout_test_used_for_selection": false
+}

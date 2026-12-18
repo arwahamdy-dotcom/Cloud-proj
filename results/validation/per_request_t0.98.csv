@@ -1,0 +1,401 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+val-0001,val-p0001,exact,first,,Where can you find your account number for Bank of America?,correct_miss,False,,,,True,,,,41.05
+val-0002,val-p0001,exact,second,val-0001,Where can you find your account number for Bank of America?,correct_hit,True,val-0001,Where can you find your account number for Bank of America?,1.0,False,,,,25.21
+val-0003,val-p0002,exact,first,,Why sound cannot travel through vacuum?,correct_miss,False,,,,True,,,,26.66
+val-0004,val-p0002,exact,second,val-0003,Why sound cannot travel through vacuum?,correct_hit,True,val-0003,Why sound cannot travel through vacuum?,1.0,False,,,,27.28
+val-0005,val-p0003,exact,first,,What is it like to work in Maldives?,correct_miss,False,,,,True,,,,27.98
+val-0006,val-p0003,exact,second,val-0005,What is it like to work in Maldives?,correct_hit,True,val-0005,What is it like to work in Maldives?,1.0000000000000002,False,,,,26.23
+val-0007,val-p0004,different_easy,first,,I am just getting in the financial planning business offering just about every financial product. It is an independent firm. What are some of the best practices to get new clients to come for a meeting since I do not have the large marketing budgets as the bigger firms?,correct_miss,False,,,,True,,,,34.9
+val-0008,val-p0004,different_easy,second,,What is an average annual catering budget for a business of more than 10 people for team lunches/client meetings etc?,correct_miss,False,,,0.37783169734466077,True,,,,30.86
+val-0009,val-p0005,paraphrase,first,,How good is Rutgers MBS - Analytics program?,correct_miss,False,,,,True,,,,33.36
+val-0010,val-p0005,paraphrase,second,val-0009,How good is MBS Analytics at Rutgers University and its placement?,missed_reuse,False,,,0.9238244397842894,True,,,,31.94
+val-0011,val-p0006,different_hard,first,,Can somebody from PwC share their articleship experience?,correct_miss,False,,,,True,,,,33.21
+val-0012,val-p0006,different_hard,second,,Can anybody share their articleship experience?,correct_miss,False,,,0.7478936081352451,True,,,,28.79
+val-0013,val-p0007,different_easy,first,,Are there any free email search engines?,correct_miss,False,,,,True,,,,28.73
+val-0014,val-p0007,different_easy,second,,Has one of the major search engines already attempted to buy Quora?,correct_miss,False,,,0.3248750630088945,True,,,,31.68
+val-0015,val-p0008,paraphrase,first,,What is the difference between multiple alleles and polygenes?,correct_miss,False,,,,True,,,,29.28
+val-0016,val-p0008,paraphrase,second,val-0015,What is the difference between inheritance by multiple alleles and polygenic inheritance? How are they similar?,missed_reuse,False,,,0.823241615589968,True,,,,36.01
+val-0017,val-p0009,exact,first,,How do I stop worrying about becoming a felon if I'm not breaking any laws?,correct_miss,False,,,,True,,,,35.29
+val-0018,val-p0009,exact,second,val-0017,How do I stop worrying about becoming a felon if I'm not breaking any laws?,correct_hit,True,val-0017,How do I stop worrying about becoming a felon if I'm not breaking any laws?,1.0000000000000002,False,,,,32.83
+val-0019,val-p0010,different_easy,first,,"Would most women prefer a bulky, thick-muscled man over a lean, ripped man?",correct_miss,False,,,,True,,,,33.5
+val-0020,val-p0010,different_easy,second,,"What is the difference between lean, bulky and toned muscle?",correct_miss,False,,,0.5475126261167274,True,,,,31.97
+val-0021,val-p0011,different_hard,first,,How do you change the privacy settings on Twitter?,correct_miss,False,,,,True,,,,30.85
+val-0022,val-p0011,different_hard,second,,How do you change the privacy settings on YouTube?,correct_miss,False,,,0.6913658015484048,True,,,,32.54
+val-0023,val-p0012,paraphrase,first,,What will it takes me to be a good data analyst?,correct_miss,False,,,,True,,,,30.8
+val-0024,val-p0012,paraphrase,second,val-0023,How can I become a great Data Analyst?,missed_reuse,False,,,0.8657434619093939,True,,,,31.29
+val-0025,val-p0013,different_hard,first,,Why do men visit prostitutes?,correct_miss,False,,,,True,,,,31.58
+val-0026,val-p0013,different_hard,second,,Why do most married men visit prostitutes?,correct_miss,False,,,0.9216307457003479,True,,,,31.29
+val-0027,val-p0014,different_hard,first,,What is the future of EC engineer in?,correct_miss,False,,,,True,,,,34.95
+val-0028,val-p0014,different_hard,second,,What is the future of EC engineer in Gujarat?,correct_miss,False,,,0.8881129152651023,True,,,,36.42
+val-0029,val-p0015,exact,first,,What are some legal steps to take before starting your career in online journalism?,correct_miss,False,,,,True,,,,34.89
+val-0030,val-p0015,exact,second,val-0029,What are some legal steps to take before starting your career in online journalism?,correct_hit,True,val-0029,What are some legal steps to take before starting your career in online journalism?,1.0,False,,,,32.07
+val-0031,val-p0016,different_easy,first,,Are you a new translator from English to regional languages looking for experience in translating boos?,correct_miss,False,,,,True,,,,35.26
+val-0032,val-p0016,different_easy,second,,What is the more intelligent response to excessive political correctness?,correct_miss,False,,,0.10881221126071905,True,,,,32.19
+val-0033,val-p0017,paraphrase,first,,What is the future of the LGBT community in India?,correct_miss,False,,,,True,,,,35.0
+val-0034,val-p0017,paraphrase,second,val-0033,What will be the future of LGBT in india?,missed_reuse,False,,,0.968172588161053,True,,,,34.64
+val-0035,val-p0018,different_hard,first,,How do I study in canada after 10+2 medical study from india?,correct_miss,False,,,,True,,,,32.59
+val-0036,val-p0018,different_hard,second,,How can I study medical in USA after 12th in India?,correct_miss,False,,,0.6881006860312012,True,,,,35.8
+val-0037,val-p0019,different_hard,first,,How can I make myself eat in school?,correct_miss,False,,,,True,,,,30.38
+val-0038,val-p0019,different_hard,second,,How can I make myself eat?,correct_miss,False,,,0.8383085406051793,True,,,,33.05
+val-0039,val-p0020,exact,first,,What is an automated system?,correct_miss,False,,,,True,,,,31.87
+val-0040,val-p0020,exact,second,val-0039,What is an automated system?,correct_hit,True,val-0039,What is an automated system?,1.0,False,,,,30.46
+val-0041,val-p0021,different_easy,first,,What is the gross margin of super markets in India?,correct_miss,False,,,,True,,,,30.92
+val-0042,val-p0021,different_easy,second,,What is the gross margin for stationery items?,correct_miss,False,,,0.4731814961326202,True,,,,31.62
+val-0043,val-p0022,paraphrase,first,,What are some examples of traditional economic system?,correct_miss,False,,,,True,,,,30.41
+val-0044,val-p0022,paraphrase,second,val-0043,What are some examples of traditional economic systems?,correct_hit,True,val-0043,What are some examples of traditional economic system?,0.9883116921115075,False,,,,31.38
+val-0045,val-p0023,exact,first,,What is the Emergency Quota Act?,correct_miss,False,,,,True,,,,33.0
+val-0046,val-p0023,exact,second,val-0045,What is the Emergency Quota Act?,correct_hit,True,val-0045,What is the Emergency Quota Act?,1.0,False,,,,30.81
+val-0047,val-p0024,paraphrase,first,,Why do serial killers kill?,correct_miss,False,,,,True,,,,33.15
+val-0048,val-p0024,paraphrase,second,val-0047,Why do serial killers enjoy killing?,missed_reuse,False,,,0.9157568642993542,True,,,,33.15
+val-0049,val-p0025,different_hard,first,,What do 16 year olds do?,correct_miss,False,,,,True,,,,29.26
+val-0050,val-p0025,different_hard,second,,What do you think of 16 year olds?,correct_miss,False,,,0.712102848183908,True,,,,32.47
+val-0051,val-p0026,exact,first,,Can I have the B2B tech companies in Dallas?,correct_miss,False,,,,True,,,,34.24
+val-0052,val-p0026,exact,second,val-0051,Can I have the B2B tech companies in Dallas?,correct_hit,True,val-0051,Can I have the B2B tech companies in Dallas?,1.0,False,,,,33.63
+val-0053,val-p0027,different_hard,first,,How would ancient people react to guns?,correct_miss,False,,,,True,,,,31.51
+val-0054,val-p0027,different_hard,second,,How would ancient people react to computers?,correct_miss,False,,,0.6170030805319784,True,,,,35.56
+val-0055,val-p0028,paraphrase,first,,Has your/a dog ever saved your life or the life of someone you know?,correct_miss,False,,,,True,,,,33.96
+val-0056,val-p0028,paraphrase,second,val-0055,Has your pet ever saved someone's/your life?,missed_reuse,False,,,0.8796073321236202,True,,,,31.57
+val-0057,val-p0029,different_easy,first,,Is this how my plasti dip should look?,correct_miss,False,,,,True,,,,30.66
+val-0058,val-p0029,different_easy,second,,What is Plasti Dip made of?,correct_miss,False,,,0.6927608190872954,True,,,,33.12
+val-0059,val-p0030,different_easy,first,,"""Hindi (language): What is the meaning of """"aap chutiye hai""""?""",correct_miss,False,,,,True,,,,33.33
+val-0060,val-p0030,different_easy,second,,Hindi (language): What is meaning of the film titled' Raanjhanna'?,correct_miss,False,,,0.49228840613340497,True,,,,33.85
+val-0061,val-p0031,different_hard,first,,Which thumb impression is used by illiterate in place of signature?,correct_miss,False,,,,True,,,,37.16
+val-0062,val-p0031,different_hard,second,,Why thumb impression is used in place of signature by illiterate?,correct_miss,False,,,0.9369600967606143,True,,,,34.78
+val-0063,val-p0032,different_hard,first,,What strikes first time visitors as special or unusual when they arrive in Moscow?,correct_miss,False,,,,True,,,,36.52
+val-0064,val-p0032,different_hard,second,,What strikes first time visitors as special or unusual when they arrive in Tokyo?,correct_miss,False,,,0.7591145621672487,True,,,,32.11
+val-0065,val-p0033,different_easy,first,,What are some of the reasons for not wearing jeans?,correct_miss,False,,,,True,,,,31.42
+val-0066,val-p0033,different_easy,second,,Which satellite does Multichoice use?,correct_miss,False,,,0.031497459923870055,True,,,,37.72
+val-0067,val-p0034,paraphrase,first,,What does saffron taste like?,correct_miss,False,,,,True,,,,31.71
+val-0068,val-p0034,paraphrase,second,val-0067,What sort of taste does saffron give to food?,missed_reuse,False,,,0.9189872802208473,True,,,,49.83
+val-0069,val-p0035,exact,first,,"Which is better, trust or science?",correct_miss,False,,,,True,,,,31.66
+val-0070,val-p0035,exact,second,val-0069,"Which is better, trust or science?",correct_hit,True,val-0069,"Which is better, trust or science?",1.0,False,,,,30.9
+val-0071,val-p0036,paraphrase,first,,What do you think about hijab?,correct_miss,False,,,,True,,,,29.97
+val-0072,val-p0036,paraphrase,second,val-0071,What do you guys think about Hijabs?,missed_reuse,False,,,0.9583809073728683,True,,,,29.92
+val-0073,val-p0037,exact,first,,Why do big meteors usually fall on non populated areas?,correct_miss,False,,,,True,,,,31.18
+val-0074,val-p0037,exact,second,val-0073,Why do big meteors usually fall on non populated areas?,correct_hit,True,val-0073,Why do big meteors usually fall on non populated areas?,1.0,False,,,,33.01
+val-0075,val-p0038,different_easy,first,,What are some tips on making it through the job interview process at Gannett?,correct_miss,False,,,,True,,,,38.7
+val-0076,val-p0038,different_easy,second,,NAME top small amount stocks for share market?,correct_miss,False,,,-0.004538577103939041,True,,,,31.99
+val-0077,val-p0039,different_easy,first,,What software engineer level at big tech companies in the Bay Area have a $165k base salary?,correct_miss,False,,,,True,,,,36.21
+val-0078,val-p0039,different_easy,second,,Why are some software engineers being paid obscenely huge salaries even for junior level roles in the SF Bay Area?,correct_miss,False,,,0.7393831005899661,True,,,,35.85
+val-0079,val-p0040,different_easy,first,,How can a Nigerian citizen migrate to Canada permanently?,correct_miss,False,,,,True,,,,31.12
+val-0080,val-p0040,different_easy,second,,What are the drawbacks of migrating to Canada?,correct_miss,False,,,0.5656712305134685,True,,,,33.4
+val-0081,val-p0041,different_hard,first,,Which is the best Forex trading company in India?,correct_miss,False,,,,True,,,,30.62
+val-0082,val-p0041,different_hard,second,,Which is the best forex trading company?,correct_miss,False,,,0.9177263740915909,True,,,,29.71
+val-0083,val-p0042,different_easy,first,,How can you check your status for the green card lottery?,correct_miss,False,,,,True,,,,30.5
+val-0084,val-p0042,different_easy,second,,What are my chances to get Green Card through DV lottery if I won it with a high number?,correct_miss,False,,,0.663588326455369,True,,,,36.23
+val-0085,val-p0043,exact,first,,Which is the best rooting app?,correct_miss,False,,,,True,,,,31.03
+val-0086,val-p0043,exact,second,val-0085,Which is the best rooting app?,correct_hit,True,val-0085,Which is the best rooting app?,1.0,False,,,,30.05
+val-0087,val-p0044,exact,first,,What are the real reasons for farmers suicides in India?,correct_miss,False,,,,True,,,,32.56
+val-0088,val-p0044,exact,second,val-0087,What are the real reasons for farmers suicides in India?,correct_hit,True,val-0087,What are the real reasons for farmers suicides in India?,1.0,False,,,,33.52
+val-0089,val-p0045,different_hard,first,,What happens if you can't ejaculate?,correct_miss,False,,,,True,,,,31.66
+val-0090,val-p0045,different_hard,second,,What happens if you don't ejaculate?,correct_miss,False,,,0.9075716932838015,True,,,,32.09
+val-0091,val-p0046,exact,first,,Why do puppies have big bellies?,correct_miss,False,,,,True,,,,35.95
+val-0092,val-p0046,exact,second,val-0091,Why do puppies have big bellies?,correct_hit,True,val-0091,Why do puppies have big bellies?,0.9999999999999998,False,,,,35.8
+val-0093,val-p0047,different_hard,first,,How much does it cost to repair a broken iPhone 6s screen in Bangalore?,correct_miss,False,,,,True,,,,34.14
+val-0094,val-p0047,different_hard,second,,How much does it cost to replace a broken iPhone 6s screen in India?,correct_miss,False,,,0.9155706830924101,True,,,,33.36
+val-0095,val-p0048,exact,first,,What are the steps to follow or things to consider while making a frame for a go-kart?,correct_miss,False,,,,True,,,,40.34
+val-0096,val-p0048,exact,second,val-0095,What are the steps to follow or things to consider while making a frame for a go-kart?,correct_hit,True,val-0095,What are the steps to follow or things to consider while making a frame for a go-kart?,1.0000000000000002,False,,,,36.6
+val-0097,val-p0049,different_hard,first,,How can I write a C program to check whether a number is prime or composite using for loop?,correct_miss,False,,,,True,,,,55.1
+val-0098,val-p0049,different_hard,second,,How do I write a C program to check whether a number is prime or not?,correct_miss,False,,,0.8918185357874386,True,,,,36.04
+val-0099,val-p0050,exact,first,,What celebrities support the West Memphis Three?,correct_miss,False,,,,True,,,,29.41
+val-0100,val-p0050,exact,second,val-0099,What celebrities support the West Memphis Three?,correct_hit,True,val-0099,What celebrities support the West Memphis Three?,1.0000000000000002,False,,,,30.59
+val-0101,val-p0051,different_easy,first,,Queen (band): How many years did Freddie Mercury take to create Bohemian Rhapsody?,correct_miss,False,,,,True,,,,32.23
+val-0102,val-p0051,different_easy,second,,Queen (band): Is Bohemian Rhapsody the greatest song ever?,correct_miss,False,,,0.6631877914556715,True,,,,30.8
+val-0103,val-p0052,different_easy,first,,Why cannot Non Muslims accept that Prophet Muhammad (SAW) is a true Prophet if he could split apart the moon?,correct_miss,False,,,,True,,,,38.27
+val-0104,val-p0052,different_easy,second,,Why do Muslims believe that prophet Muhammad (peace be upon him) split the moon?,correct_miss,False,,,0.8540254947672887,True,,,,32.51
+val-0105,val-p0053,paraphrase,first,,What are the top 100 books must read?,correct_miss,False,,,,True,,,,30.88
+val-0106,val-p0053,paraphrase,second,val-0105,What are your top 100 must-read books?,missed_reuse,False,,,0.9527521601502834,True,,,,30.52
+val-0107,val-p0054,different_easy,first,,Which Scooty I should prefer: Honda Activa or Hero maestro or Yamaha fascino?,correct_miss,False,,,,True,,,,34.51
+val-0108,val-p0054,different_easy,second,,which materials can be used to make my yamaha fascino bike shine and protect colour,correct_miss,False,,,0.31962495271302344,True,,,,35.15
+val-0109,val-p0055,different_easy,first,,Which is the best country for immigration in terms of job opportunities and citizenship?,correct_miss,False,,,,True,,,,33.32
+val-0110,val-p0055,different_easy,second,,What is the best job for an Egyptian that allows him to immigrate and live in any country in Europe or America?,correct_miss,False,,,0.5258051356912153,True,,,,37.9
+val-0111,val-p0056,different_hard,first,,How do I make chili?,correct_miss,False,,,,True,,,,34.32
+val-0112,val-p0056,different_hard,second,,How do you make a chili dog?,correct_miss,False,,,0.81621119294192,True,,,,31.22
+val-0113,val-p0057,different_easy,first,,How do you clean the rust in BBQ grills?,correct_miss,False,,,,True,,,,30.49
+val-0114,val-p0057,different_easy,second,,How can I clean my BBQ grill?,correct_miss,False,,,0.8577815574781416,True,,,,31.9
+val-0115,val-p0058,different_easy,first,,How do I become Olympic shooter from India?,correct_miss,False,,,,True,,,,31.25
+val-0116,val-p0058,different_easy,second,,Theare is no one statement that will change established movement?,correct_miss,False,,,0.07208574168366859,True,,,,32.61
+val-0117,val-p0059,different_hard,first,,How do I master algorithms?,correct_miss,False,,,,True,,,,33.79
+val-0118,val-p0059,different_hard,second,,How do I master algorithms in 6 months?,correct_miss,False,,,0.7963895652478346,True,,,,31.25
+val-0119,val-p0060,exact,first,,What are the best practices to observe your surroundings like Sherlock Holmes does?,correct_miss,False,,,,True,,,,31.98
+val-0120,val-p0060,exact,second,val-0119,What are the best practices to observe your surroundings like Sherlock Holmes does?,correct_hit,True,val-0119,What are the best practices to observe your surroundings like Sherlock Holmes does?,0.9999999999999999,False,,,,31.96
+val-0121,val-p0061,exact,first,,Hillary Clinton stated the nuclear response is 4 minutes at the debate. Has the US ever officially stated the nuclear response time to the public?,correct_miss,False,,,,True,,,,35.42
+val-0122,val-p0061,exact,second,val-0121,Hillary Clinton stated the nuclear response is 4 minutes at the debate. Has the US ever officially stated the nuclear response time to the public?,correct_hit,True,val-0121,Hillary Clinton stated the nuclear response is 4 minutes at the debate. Has the US ever officially stated the nuclear response time to the public?,1.0,False,,,,36.08
+val-0123,val-p0062,different_hard,first,,How do dominant and recessive traits compare and contrast?,correct_miss,False,,,,True,,,,31.25
+val-0124,val-p0062,different_hard,second,,How do dominant and recessive alleles compare and contrast?,correct_miss,False,,,0.9082302933960801,True,,,,31.95
+val-0125,val-p0063,paraphrase,first,,Why do Americans girls disconnect the chat immediately if I tell them that I'm an Indian?,correct_miss,False,,,,True,,,,36.93
+val-0126,val-p0063,paraphrase,second,val-0125,Why do Americans girls disconnect the chat immediately if I tell them that I'm an Indian? What is their perception about Indian guys?,missed_reuse,False,,,0.9631846042124703,True,,,,35.0
+val-0127,val-p0064,paraphrase,first,,What percentage of doctors make house calls in California?,correct_miss,False,,,,True,,,,31.91
+val-0128,val-p0064,paraphrase,second,val-0127,How many doctors in California perform house calls?,missed_reuse,False,,,0.9100247402600228,True,,,,32.15
+val-0129,val-p0065,different_hard,first,,How can I Publish Theses on Endocrinology and Metabolism on International Library for thesis?,correct_miss,False,,,,True,,,,31.99
+val-0130,val-p0065,different_hard,second,,How can I Publish Theses on Cytokine on International Library for thesis?,correct_miss,False,,,0.6359362384937509,True,,,,34.31
+val-0131,val-p0066,paraphrase,first,,How do I regain my passion for drawing?,correct_miss,False,,,,True,,,,30.5
+val-0132,val-p0066,paraphrase,second,val-0131,How do I regain my passion in drawing?,correct_hit,True,val-0131,How do I regain my passion for drawing?,0.9900501631602372,False,,,,34.2
+val-0133,val-p0067,exact,first,,Who created KQED radio jingle?,correct_miss,False,,,,True,,,,34.11
+val-0134,val-p0067,exact,second,val-0133,Who created KQED radio jingle?,correct_hit,True,val-0133,Who created KQED radio jingle?,1.0000000000000002,False,,,,33.12
+val-0135,val-p0068,paraphrase,first,,"As a fresher, how should I learn Big Data Hadoop and How productive will it be?",correct_miss,False,,,,True,,,,37.51
+val-0136,val-p0068,paraphrase,second,val-0135,How can I learn hadoop or nosql as Big Data personally?,missed_reuse,False,,,0.8435707387677481,True,,,,33.05
+val-0137,val-p0069,different_easy,first,,Is it true that Janis Joplin left money in her will for a post-funeral party?,correct_miss,False,,,,True,,,,33.14
+val-0138,val-p0069,different_easy,second,,What do you want as your funeral song?,correct_miss,False,,,0.3283687303461603,True,,,,33.67
+val-0139,val-p0070,paraphrase,first,,How do I maximize profit in business?,correct_miss,False,,,,True,,,,37.27
+val-0140,val-p0070,paraphrase,second,val-0139,What are some ways to maximize profit in a business?,missed_reuse,False,,,0.9609509430908054,True,,,,33.43
+val-0141,val-p0071,exact,first,,"If you found evidence that god does not exist, what would you do?",correct_miss,False,,,,True,,,,32.27
+val-0142,val-p0071,exact,second,val-0141,"If you found evidence that god does not exist, what would you do?",correct_hit,True,val-0141,"If you found evidence that god does not exist, what would you do?",1.0,False,,,,34.67
+val-0143,val-p0072,different_hard,first,,How much do top management consulting firms charge clients per consultant?,correct_miss,False,,,,True,,,,33.04
+val-0144,val-p0072,different_hard,second,,How much do top management consulting firms charge clients per consultant in 2015?,correct_miss,False,,,0.9389063448716605,True,,,,31.95
+val-0145,val-p0073,different_hard,first,,What is the doctor-patient relationship like?,correct_miss,False,,,,True,,,,31.06
+val-0146,val-p0073,different_hard,second,,What is the doctor-patient relationship like when the patient is a more senior doctor?,correct_miss,False,,,0.8110128068592471,True,,,,33.58
+val-0147,val-p0074,different_easy,first,,Who was the best Muay Thai fighter ever?,correct_miss,False,,,,True,,,,32.12
+val-0148,val-p0074,different_easy,second,,"Martial Arts: Who is more likely to win a stand up fight? A practitioner of Kung Fu (Choose any style), a Muay Thai Fighter, or a Boxer?",correct_miss,False,,,0.6507546294889347,True,,,,37.16
+val-0149,val-p0075,exact,first,,What is the kind of person you want to be?,correct_miss,False,,,,True,,,,33.45
+val-0150,val-p0075,exact,second,val-0149,What is the kind of person you want to be?,correct_hit,True,val-0149,What is the kind of person you want to be?,0.9999999999999998,False,,,,33.15
+val-0151,val-p0076,different_easy,first,,What happens if i don't take my call for Myntra order?,correct_miss,False,,,,True,,,,32.57
+val-0152,val-p0076,different_easy,second,,Why don’t clothing companies sell clothes themselves on Myntra Flipkart etc. but do so through other companies?,correct_miss,False,,,0.25541183884617413,True,,,,34.61
+val-0153,val-p0077,paraphrase,first,,Can a man live without sex?,correct_miss,False,,,,True,,,,30.04
+val-0154,val-p0077,paraphrase,second,val-0153,Can a man live without having sex?,correct_hit,True,val-0153,Can a man live without sex?,0.9871384718871058,False,,,,33.32
+val-0155,val-p0078,different_hard,first,,Why is septa's regional rail so poorly run?,correct_miss,False,,,,True,,,,31.03
+val-0156,val-p0078,different_hard,second,,Why is septa's regional so poorly run?,correct_miss,False,,,0.8244984730318693,True,,,,29.85
+val-0157,val-p0079,different_easy,first,,"""Could anyone help me understand the grammar behind the sentence """"I am done"""" and furthermore explain me if the sentence """"The bus is stopped is correct?""",correct_miss,False,,,,True,,,,35.33
+val-0158,val-p0079,different_easy,second,,English Grammar: Is it 'Can you explain me?' or 'Could you explain me?',correct_miss,False,,,0.2926858823847895,True,,,,33.94
+val-0159,val-p0080,different_easy,first,,What is the application deadline for software engineer roles at Google? There is no specified deadline on the official website.,correct_miss,False,,,,True,,,,35.22
+val-0160,val-p0080,different_easy,second,,"If applications deadline is on 1st of Nov, when is the best time to apply before the deadline?",correct_miss,False,,,0.5202476091719641,True,,,,33.39
+val-0161,val-p0081,paraphrase,first,,Where and how is data processed?,correct_miss,False,,,,True,,,,34.93
+val-0162,val-p0081,paraphrase,second,val-0161,What is data processing?,missed_reuse,False,,,0.7992169351466252,True,,,,33.34
+val-0163,val-p0082,paraphrase,first,,What's the difference between a commercial and charter flight?,correct_miss,False,,,,True,,,,31.6
+val-0164,val-p0082,paraphrase,second,val-0163,What is the major difference in the airplane between a charter flight and a commercial flight?,missed_reuse,False,,,0.950617030970819,True,,,,33.82
+val-0165,val-p0083,different_hard,first,,What is the family life of an officer in the Indian army?,correct_miss,False,,,,True,,,,33.7
+val-0166,val-p0083,different_hard,second,,How is the life of an officer in Indian Army?,correct_miss,False,,,0.8876139332719655,True,,,,34.96
+val-0167,val-p0084,different_easy,first,,How do we calculate the Adj R square in a time series?,correct_miss,False,,,,True,,,,35.67
+val-0168,val-p0084,different_easy,second,,What is an acceptable range for r-squared in real-world environments?,correct_miss,False,,,0.38867727704826366,True,,,,33.04
+val-0169,val-p0085,paraphrase,first,,What is the best way to prepare for CDS & SSB?,correct_miss,False,,,,True,,,,35.07
+val-0170,val-p0085,paraphrase,second,val-0169,How do I prepare for CDS and SSB?,missed_reuse,False,,,0.9719059140349929,True,,,,29.82
+val-0171,val-p0086,different_easy,first,,Why do planes fly east towards Australia?,correct_miss,False,,,,True,,,,32.63
+val-0172,val-p0086,different_easy,second,,I've never been on a plane or travelled outside of America. I'm going to France this summer. What are some tips or things I should know about flying and international travel?,correct_miss,False,,,0.3178085262466399,True,,,,35.36
+val-0173,val-p0087,exact,first,,What could happen if I drove before I got my license and I got pulled over? I have my permit.,correct_miss,False,,,,True,,,,35.47
+val-0174,val-p0087,exact,second,val-0173,What could happen if I drove before I got my license and I got pulled over? I have my permit.,correct_hit,True,val-0173,What could happen if I drove before I got my license and I got pulled over? I have my permit.,0.9999999999999998,False,,,,49.35
+val-0175,val-p0088,different_hard,first,,Do you think traditional security methods will still be valid?,correct_miss,False,,,,True,,,,36.73
+val-0176,val-p0088,different_hard,second,,Do you think traditional security methods will still be valid? Why? Or Why not?,wrong_hit,True,val-0175,Do you think traditional security methods will still be valid?,0.986346200244174,False,,,,36.26
+val-0177,val-p0089,different_easy,first,,"""What does it mean when someone says """"I would be honored""""?""",correct_miss,False,,,,True,,,,33.56
+val-0178,val-p0089,different_easy,second,,"""What do you say to someone who is constantly making """"jokingly"""" mean comments at you all the time?""",correct_miss,False,,,0.16196823648500952,True,,,,36.4
+val-0179,val-p0090,paraphrase,first,,Why weren't soldiers of Subhash Chandra Bose's Indian National Army integrated into the Indian armed forces after independence? What was the official reason given and what is actual reason?,correct_miss,False,,,,True,,,,37.96
+val-0180,val-p0090,paraphrase,second,val-0179,Why didn't the INA get integrated in the Indian Army after India got its independence?,missed_reuse,False,,,0.7219132222509127,True,,,,34.87
+val-0181,val-p0091,different_easy,first,,What is gladiator period in L&T infotech?,correct_miss,False,,,,True,,,,33.67
+val-0182,val-p0091,different_easy,second,,What are the designations and banding at L&T Infotech?,correct_miss,False,,,0.5379229562044506,True,,,,33.08
+val-0183,val-p0092,different_easy,first,,Is my car safe to use? My temperature gauge goes to hot engine than back to normal?,correct_miss,False,,,,True,,,,34.39
+val-0184,val-p0092,different_easy,second,,What causes a car temperature gauge to start on cold?,correct_miss,False,,,0.590259555871699,True,,,,47.5
+val-0185,val-p0093,paraphrase,first,,How does a muscle work?,correct_miss,False,,,,True,,,,28.84
+val-0186,val-p0093,paraphrase,second,val-0185,How do muscles work?,missed_reuse,False,,,0.9445558225332179,True,,,,31.03
+val-0187,val-p0094,paraphrase,first,,Which type of earrings are more popular these days?,correct_miss,False,,,,True,,,,32.61
+val-0188,val-p0094,paraphrase,second,val-0187,Which type of earrings are popular these days?,missed_reuse,False,,,0.9769934659659264,True,,,,32.43
+val-0189,val-p0095,different_hard,first,,What is the minimum gate cut off mark for joining in any of the PSU's in India?,correct_miss,False,,,,True,,,,32.33
+val-0190,val-p0095,different_hard,second,,What is the minimum gate cut off mark in electrical for joining in any of the PSU's in India?,correct_miss,False,,,0.9715159599595123,True,,,,36.33
+val-0191,val-p0096,paraphrase,first,,"""What does Tyler Durden mean when he says """"you are all singing, all dancing crap of the world"""" in Fight Club?""",correct_miss,False,,,,True,,,,37.05
+val-0192,val-p0096,paraphrase,second,val-0191,"""What does the statement """"You are the all singing, all dancing crap of the world."""" from the movie Fight Club mean?""",missed_reuse,False,,,0.7653922301954664,True,,,,39.34
+val-0193,val-p0097,different_hard,first,,"What is the difference between EEE, ECE and E&I?",correct_miss,False,,,,True,,,,34.3
+val-0194,val-p0097,different_hard,second,,What is the difference between EEE and ECE?,correct_miss,False,,,0.8808860722933528,True,,,,33.3
+val-0195,val-p0098,exact,first,,What's so special about Madurai?,correct_miss,False,,,,True,,,,33.19
+val-0196,val-p0098,exact,second,val-0195,What's so special about Madurai?,correct_hit,True,val-0195,What's so special about Madurai?,0.9999999999999999,False,,,,31.27
+val-0197,val-p0099,different_easy,first,,What is it like to be straight?,correct_miss,False,,,,True,,,,34.92
+val-0198,val-p0099,different_easy,second,,What is a straight news?,correct_miss,False,,,0.49944184748393605,True,,,,31.52
+val-0199,val-p0100,paraphrase,first,,Why haven't the Twin Towers been rebuilt?,correct_miss,False,,,,True,,,,33.61
+val-0200,val-p0100,paraphrase,second,val-0199,Will the Twin Towers be rebuilt? Why or why not?,missed_reuse,False,,,0.8847245442637994,True,,,,34.77
+val-0201,val-p0101,exact,first,,What is the difference between a software developer and a software architect?,correct_miss,False,,,,True,,,,34.32
+val-0202,val-p0101,exact,second,val-0201,What is the difference between a software developer and a software architect?,correct_hit,True,val-0201,What is the difference between a software developer and a software architect?,1.0,False,,,,32.91
+val-0203,val-p0102,exact,first,,What is the debilitating condition where files are stored as clusters scattered all over a disk?,correct_miss,False,,,,True,,,,33.07
+val-0204,val-p0102,exact,second,val-0203,What is the debilitating condition where files are stored as clusters scattered all over a disk?,correct_hit,True,val-0203,What is the debilitating condition where files are stored as clusters scattered all over a disk?,1.0,False,,,,33.76
+val-0205,val-p0103,exact,first,,What are the best Game of Thrones spoilers to date?,correct_miss,False,,,,True,,,,32.0
+val-0206,val-p0103,exact,second,val-0205,What are the best Game of Thrones spoilers to date?,correct_hit,True,val-0205,What are the best Game of Thrones spoilers to date?,1.0,False,,,,34.68
+val-0207,val-p0104,different_hard,first,,Does Mirena cause hair loss?,correct_miss,False,,,,True,,,,30.41
+val-0208,val-p0104,different_hard,second,,Does Axe pomade cause hair loss?,correct_miss,False,,,0.5938404209820942,True,,,,32.36
+val-0209,val-p0105,different_hard,first,,How are insurance agents compensated?,correct_miss,False,,,,True,,,,30.54
+val-0210,val-p0105,different_hard,second,,How are insurance agents compensated in India?,correct_miss,False,,,0.9035862987211072,True,,,,34.52
+val-0211,val-p0106,different_hard,first,,Could love mean sex?,correct_miss,False,,,,True,,,,32.59
+val-0212,val-p0106,different_hard,second,,Does love only mean sex?,correct_miss,False,,,0.8669589493885635,True,,,,35.85
+val-0213,val-p0107,different_hard,first,,What is the proof of Newton's second law of motion?,correct_miss,False,,,,True,,,,32.73
+val-0214,val-p0107,different_hard,second,,What are some applications of Newton's second law of motion?,correct_miss,False,,,0.7025705219712409,True,,,,32.99
+val-0215,val-p0108,different_hard,first,,What do you think about Kangana Ranaut's performance in Tanu Weds Manu Returns?,correct_miss,False,,,,True,,,,36.52
+val-0216,val-p0108,different_hard,second,,Was Kangana Ranaut's performance in Tanu Weds Manu Returns overrated?,correct_miss,False,,,0.892755543824381,True,,,,33.67
+val-0217,val-p0109,different_easy,first,,What are some fun activities for audience?,correct_miss,False,,,,True,,,,32.89
+val-0218,val-p0109,different_easy,second,,"Do white liberals support the most common form of racism, anti-white racism?",correct_miss,False,,,-0.015567260885488834,True,,,,36.45
+val-0219,val-p0110,paraphrase,first,,Does drinking coffee increase blood pressure?,correct_miss,False,,,,True,,,,36.8
+val-0220,val-p0110,paraphrase,second,val-0219,"Does coffee raise blood pressure and, if so, for how long?",missed_reuse,False,,,0.9272209613228412,True,,,,32.45
+val-0221,val-p0111,exact,first,,What are examples of school stereotypes?,correct_miss,False,,,,True,,,,34.53
+val-0222,val-p0111,exact,second,val-0221,What are examples of school stereotypes?,correct_hit,True,val-0221,What are examples of school stereotypes?,0.9999999999999998,False,,,,32.47
+val-0223,val-p0112,exact,first,,What are the feelings after getting placed in?,correct_miss,False,,,,True,,,,33.49
+val-0224,val-p0112,exact,second,val-0223,What are the feelings after getting placed in?,correct_hit,True,val-0223,What are the feelings after getting placed in?,1.0000000000000002,False,,,,31.37
+val-0225,val-p0113,exact,first,,What are the documents required for date of birth proof for fresh passport if birth date is before 26/01/1989?,correct_miss,False,,,,True,,,,33.5
+val-0226,val-p0113,exact,second,val-0225,What are the documents required for date of birth proof for fresh passport if birth date is before 26/01/1989?,correct_hit,True,val-0225,What are the documents required for date of birth proof for fresh passport if birth date is before 26/01/1989?,1.0,False,,,,32.22
+val-0227,val-p0114,different_easy,first,,How do I ask someone on a date?,correct_miss,False,,,,True,,,,31.67
+val-0228,val-p0114,different_easy,second,,What's the best way to ask someone to not date anyone for a while?,correct_miss,False,,,0.6979346027068394,True,,,,32.91
+val-0229,val-p0115,paraphrase,first,,How do I emigrate to Australia?,correct_miss,False,,,,True,,,,31.49
+val-0230,val-p0115,paraphrase,second,val-0229,What's the easiest way to emigrate to Australia?,missed_reuse,False,,,0.9114325805015525,True,,,,35.27
+val-0231,val-p0116,paraphrase,first,,How do I survive in Phd?,correct_miss,False,,,,True,,,,32.94
+val-0232,val-p0116,paraphrase,second,val-0231,How do I survive PhD?,correct_hit,True,val-0231,How do I survive in Phd?,0.9876167787859826,False,,,,31.82
+val-0233,val-p0117,different_hard,first,,Who are some good poetry authors?,correct_miss,False,,,,True,,,,30.49
+val-0234,val-p0117,different_hard,second,,Who are some of the best poetry authors?,correct_miss,False,,,0.9598190954979395,True,,,,31.0
+val-0235,val-p0118,exact,first,,How do I score above 95 in CBSE boards 2017 in 2 months?,correct_miss,False,,,,True,,,,30.99
+val-0236,val-p0118,exact,second,val-0235,How do I score above 95 in CBSE boards 2017 in 2 months?,correct_hit,True,val-0235,How do I score above 95 in CBSE boards 2017 in 2 months?,1.0,False,,,,31.37
+val-0237,val-p0119,different_hard,first,,How do I start my career in life science consultancy?,correct_miss,False,,,,True,,,,30.91
+val-0238,val-p0119,different_hard,second,,How do I start my career as a consultant in a consultancy firm?,correct_miss,False,,,0.6956140293565156,True,,,,30.7
+val-0239,val-p0120,exact,first,,What do you think about the book 48 laws of power?,correct_miss,False,,,,True,,,,32.94
+val-0240,val-p0120,exact,second,val-0239,What do you think about the book 48 laws of power?,correct_hit,True,val-0239,What do you think about the book 48 laws of power?,1.0,False,,,,31.99
+val-0241,val-p0121,different_hard,first,,What is it like to live in Spain for an Indian?,correct_miss,False,,,,True,,,,33.2
+val-0242,val-p0121,different_hard,second,,What is it like to live in Spain?,correct_miss,False,,,0.841502167554198,True,,,,32.83
+val-0243,val-p0122,exact,first,,Who are the best Delhi architects?,correct_miss,False,,,,True,,,,35.38
+val-0244,val-p0122,exact,second,val-0243,Who are the best Delhi architects?,correct_hit,True,val-0243,Who are the best Delhi architects?,1.0,False,,,,31.5
+val-0245,val-p0123,different_hard,first,,Which startups in India have the best workplace cultures?,correct_miss,False,,,,True,,,,30.46
+val-0246,val-p0123,different_hard,second,,Which IT startup in India have the best workplace cultures?,correct_miss,False,,,0.9173406012612639,True,,,,32.42
+val-0247,val-p0124,paraphrase,first,,Have you ever been fired?,correct_miss,False,,,,True,,,,30.97
+val-0248,val-p0124,paraphrase,second,val-0247,Have you ever been fired? How did you deal with it?,missed_reuse,False,,,0.9118225738613839,True,,,,31.77
+val-0249,val-p0125,different_hard,first,,What are the three kinds of joints?,correct_miss,False,,,,True,,,,30.05
+val-0250,val-p0125,different_hard,second,,What are the simple examples of fixed joints?,correct_miss,False,,,0.7323823100032296,True,,,,31.09
+val-0251,val-p0126,different_easy,first,,How do uber app track cabs at real time in android?,correct_miss,False,,,,True,,,,35.31
+val-0252,val-p0126,different_easy,second,,Uber: How does Uber animate cabs in real time in their app?,correct_miss,False,,,0.7162473346947543,True,,,,36.86
+val-0253,val-p0127,paraphrase,first,,What are the best way to promote your website?,correct_miss,False,,,,True,,,,37.35
+val-0254,val-p0127,paraphrase,second,val-0253,What is best way to promote a website?,missed_reuse,False,,,0.9758134433649416,True,,,,39.17
+val-0255,val-p0128,different_easy,first,,Can passengers rate Uber drivers if the driver cancels?,correct_miss,False,,,,True,,,,31.46
+val-0256,val-p0128,different_easy,second,,What is a good Uber driver rating?,correct_miss,False,,,0.5470036830344117,True,,,,32.7
+val-0257,val-p0129,different_easy,first,,Is there a Bible or New Testament that is written in Southern American English?,correct_miss,False,,,,True,,,,36.5
+val-0258,val-p0129,different_easy,second,,What can you do?,correct_miss,False,,,-0.02183404462383292,True,,,,34.43
+val-0259,val-p0130,different_hard,first,,What are the novels with the best twists?,correct_miss,False,,,,True,,,,32.18
+val-0260,val-p0130,different_hard,second,,What are the best twisted novels?,correct_miss,False,,,0.8358656439506679,True,,,,32.52
+val-0261,val-p0131,different_easy,first,,Is India a nation state?,correct_miss,False,,,,True,,,,31.84
+val-0262,val-p0131,different_easy,second,,Is Japan a nation-state?,correct_miss,False,,,0.7178362812857816,True,,,,30.34
+val-0263,val-p0132,exact,first,,How do I help my girlfriend to overcome depression?,correct_miss,False,,,,True,,,,34.12
+val-0264,val-p0132,exact,second,val-0263,How do I help my girlfriend to overcome depression?,correct_hit,True,val-0263,How do I help my girlfriend to overcome depression?,1.0,False,,,,31.86
+val-0265,val-p0133,different_easy,first,,Why am I always an easy target for bullies?,correct_miss,False,,,,True,,,,34.77
+val-0266,val-p0133,different_easy,second,,Why does the guy make fun of me?,correct_miss,False,,,0.466913878806721,True,,,,32.05
+val-0267,val-p0134,different_easy,first,,Is Chandigarh university good for placement?,correct_miss,False,,,,True,,,,31.02
+val-0268,val-p0134,different_easy,second,,How are the CSE placements at UIET Chandigarh?,correct_miss,False,,,0.5867081338323086,True,,,,34.21
+val-0269,val-p0135,paraphrase,first,,Who was a better leader Dr. Ambedkar or Mahatma Gandhi?,correct_miss,False,,,,True,,,,35.89
+val-0270,val-p0135,paraphrase,second,val-0269,"Who was a better leader, Bhimrao Ambedkar or Mahatma Gandhi?",missed_reuse,False,,,0.9303877330920262,True,,,,34.02
+val-0271,val-p0136,different_easy,first,,Who began the railway?,correct_miss,False,,,,True,,,,34.57
+val-0272,val-p0136,different_easy,second,,Where is the railway staff college?,correct_miss,False,,,0.5553928110190591,True,,,,31.65
+val-0273,val-p0137,different_easy,first,,How can I be a psychologist?,correct_miss,False,,,,True,,,,32.24
+val-0274,val-p0137,different_easy,second,,How was/is it becoming/being a psychologist?,correct_miss,False,,,0.6824820676833835,True,,,,32.31
+val-0275,val-p0138,different_easy,first,,Attraction (interpersonal): What are the top 5 places to meet women?,correct_miss,False,,,,True,,,,36.94
+val-0276,val-p0138,different_easy,second,,Where is a good place to meet intelligent women who are single?,correct_miss,False,,,0.7002363064182999,True,,,,53.11
+val-0277,val-p0139,different_hard,first,,What is the temperament of a Corgi-Husky mix?,correct_miss,False,,,,True,,,,32.3
+val-0278,val-p0139,different_hard,second,,What is the temperament of a Bullmastiff/Husky mix?,correct_miss,False,,,0.8620441530587866,True,,,,31.41
+val-0279,val-p0140,different_hard,first,,What is SQL server 2008?,correct_miss,False,,,,True,,,,29.39
+val-0280,val-p0140,different_hard,second,,What is logshipping in SQL Server?,correct_miss,False,,,0.5064317876955878,True,,,,28.97
+val-0281,val-p0141,different_hard,first,,Which are the best statistics and infographics you have seen?,correct_miss,False,,,,True,,,,36.73
+val-0282,val-p0141,different_hard,second,,What are some of the best statistics you have ever seen?,correct_miss,False,,,0.8486603593107179,True,,,,33.84
+val-0283,val-p0142,paraphrase,first,,What does communism mean? Answer in simple terms with examples.,correct_miss,False,,,,True,,,,31.84
+val-0284,val-p0142,paraphrase,second,val-0283,What is communism in simple terms?,missed_reuse,False,,,0.8774831542622937,True,,,,31.15
+val-0285,val-p0143,different_hard,first,,What are some creative date ideas in Boston?,correct_miss,False,,,,True,,,,31.42
+val-0286,val-p0143,different_hard,second,,What are some creative date ideas?,correct_miss,False,,,0.8422976684072493,True,,,,32.46
+val-0287,val-p0144,different_hard,first,,How do proforma invoice and commercial invoice differ?,correct_miss,False,,,,True,,,,33.81
+val-0288,val-p0144,different_hard,second,,How does invoice and proforma invoice differ?,correct_miss,False,,,0.9412954326257025,True,,,,32.77
+val-0289,val-p0145,paraphrase,first,,"What two things would you do differently next time, to make sure the job was done right?",correct_miss,False,,,,True,,,,35.05
+val-0290,val-p0145,paraphrase,second,val-0289,What are the two things would you do differently next time to make sure the job was done right?,missed_reuse,False,,,0.9758001653846758,True,,,,34.7
+val-0291,val-p0146,different_hard,first,,What is your review of Hotel Safety?,correct_miss,False,,,,True,,,,31.57
+val-0292,val-p0146,different_hard,second,,What is your review of Hotels?,correct_miss,False,,,0.7937057454348613,True,,,,32.27
+val-0293,val-p0147,paraphrase,first,,How frequent should one shower?,correct_miss,False,,,,True,,,,36.95
+val-0294,val-p0147,paraphrase,second,val-0293,How frequently should I shower?,missed_reuse,False,,,0.9280657696179687,True,,,,33.48
+val-0295,val-p0148,exact,first,,Is Japan's Internet censored?,correct_miss,False,,,,True,,,,31.52
+val-0296,val-p0148,exact,second,val-0295,Is Japan's Internet censored?,correct_hit,True,val-0295,Is Japan's Internet censored?,0.9999999999999998,False,,,,31.23
+val-0297,val-p0149,different_hard,first,,What is the most badass thing about Leon Trotsky?,correct_miss,False,,,,True,,,,38.37
+val-0298,val-p0149,different_hard,second,,What is the most badass thing about Nikola Tesla?,correct_miss,False,,,0.5394119961975308,True,,,,32.12
+val-0299,val-p0150,different_easy,first,,My friend tells me she had forgotten how to speak her mother tongue despite only moving to Canada three years ago. Can I ask what your opinion is?,correct_miss,False,,,,True,,,,36.85
+val-0300,val-p0150,different_easy,second,,What should I do to make a girl who I have not seen for 3 years love me? She did not love me 3 years ago. Now I will see her again. How can I encourage her to love me?,correct_miss,False,,,0.2319578019205895,True,,,,36.71
+val-0301,val-p0151,paraphrase,first,,How can I make a good book trailer for upcoming novel?,correct_miss,False,,,,True,,,,32.17
+val-0302,val-p0151,paraphrase,second,val-0301,How do you make a great book trailer?,missed_reuse,False,,,0.8704821703766381,True,,,,32.48
+val-0303,val-p0152,different_easy,first,,I have a MATLAB simulink model using an artificial neural network. How can I get its MULTISIM equivalent?,correct_miss,False,,,,True,,,,34.0
+val-0304,val-p0152,different_easy,second,,"""What is the difference between """"Otokomae"""" and """"Ikemen"""" in Japanese?""",correct_miss,False,,,0.02547432133909001,True,,,,34.04
+val-0305,val-p0153,paraphrase,first,,How does conciousness create reality? Is it proven scientifacally?,correct_miss,False,,,,True,,,,35.84
+val-0306,val-p0153,paraphrase,second,val-0305,How does the mind create reality?,missed_reuse,False,,,0.738221889938337,True,,,,32.27
+val-0307,val-p0154,paraphrase,first,,What is the capital of California state?,correct_miss,False,,,,True,,,,35.49
+val-0308,val-p0154,paraphrase,second,val-0307,What is the capital of California?,missed_reuse,False,,,0.9736562540038826,True,,,,40.32
+val-0309,val-p0155,different_easy,first,,Does the PC's power supply affect performance in anyway (i.e. 300 vs. 500W)?,correct_miss,False,,,,True,,,,34.71
+val-0310,val-p0155,different_easy,second,,Graphics Cards: Can a PC with 450W power supply run a GPU with 400W power requirement?,correct_miss,False,,,0.644543508728693,True,,,,31.56
+val-0311,val-p0156,paraphrase,first,,What are some movies where dance is the central theme?,correct_miss,False,,,,True,,,,30.7
+val-0312,val-p0156,paraphrase,second,val-0311,What are some of the greatest dance movies ever?,missed_reuse,False,,,0.7439212809556406,True,,,,30.81
+val-0313,val-p0157,different_easy,first,,Why does my boyfriend choose his friends over me?,correct_miss,False,,,,True,,,,33.03
+val-0314,val-p0157,different_easy,second,,Should my boyfriend choose friends over his girlfriend for his birthday?,correct_miss,False,,,0.6251208172664483,True,,,,45.19
+val-0315,val-p0158,exact,first,,How can I reset a motherboard's bios password?,correct_miss,False,,,,True,,,,32.93
+val-0316,val-p0158,exact,second,val-0315,How can I reset a motherboard's bios password?,correct_hit,True,val-0315,How can I reset a motherboard's bios password?,1.0,False,,,,37.52
+val-0317,val-p0159,different_easy,first,,Why did Iran conduct the AMIA bombings? Was it just to terrorise Israelis or was it to increase its control of the Argentine government?,correct_miss,False,,,,True,,,,40.99
+val-0318,val-p0159,different_easy,second,,Why can’t public control or ask anything to its own government?,correct_miss,False,,,0.16382987568688562,True,,,,33.18
+val-0319,val-p0160,exact,first,,What is the fee structure of BIT Sindri?,correct_miss,False,,,,True,,,,33.16
+val-0320,val-p0160,exact,second,val-0319,What is the fee structure of BIT Sindri?,correct_hit,True,val-0319,What is the fee structure of BIT Sindri?,1.0000000000000002,False,,,,32.0
+val-0321,val-p0161,different_easy,first,,Can we take bath before exercises?,correct_miss,False,,,,True,,,,31.4
+val-0322,val-p0161,different_easy,second,,Can we do exercises after bathing?,correct_miss,False,,,0.8648275811870317,True,,,,31.71
+val-0323,val-p0162,paraphrase,first,,How are the hostel rooms at IIT Kanpur?,correct_miss,False,,,,True,,,,32.08
+val-0324,val-p0162,paraphrase,second,val-0323,Do hostel rooms in IIT Kanpur have an attached washroom?,missed_reuse,False,,,0.7658149110114819,True,,,,33.12
+val-0325,val-p0163,exact,first,,What are level curves?,correct_miss,False,,,,True,,,,36.17
+val-0326,val-p0163,exact,second,val-0325,What are level curves?,correct_hit,True,val-0325,What are level curves?,0.9999999999999998,False,,,,30.36
+val-0327,val-p0164,exact,first,,What's it like being an optical engineer?,correct_miss,False,,,,True,,,,29.85
+val-0328,val-p0164,exact,second,val-0327,What's it like being an optical engineer?,correct_hit,True,val-0327,What's it like being an optical engineer?,1.0,False,,,,31.45
+val-0329,val-p0165,paraphrase,first,,Are japanese people genetically diverse?,correct_miss,False,,,,True,,,,35.02
+val-0330,val-p0165,paraphrase,second,val-0329,Are the Japanese a genetically admixed people?,missed_reuse,False,,,0.8518910664478706,True,,,,36.42
+val-0331,val-p0166,different_easy,first,,What is the best book to study for the CPA exam?,correct_miss,False,,,,True,,,,35.18
+val-0332,val-p0166,different_easy,second,,What is the best way to understand assertions in the substantive testing part of transaction cycles in chapter A4 of the Auditing paper for the CPA exam?,correct_miss,False,,,0.3835515368155389,True,,,,37.39
+val-0333,val-p0167,paraphrase,first,,How can I update Lollipop in Redmi Note Prime?,correct_miss,False,,,,True,,,,34.2
+val-0334,val-p0167,paraphrase,second,val-0333,When will the Redmi Note 3G be updated to Lollipop?,missed_reuse,False,,,0.7091241369825332,True,,,,32.28
+val-0335,val-p0168,exact,first,,Which is the most powerfull country in the world?,correct_miss,False,,,,True,,,,35.53
+val-0336,val-p0168,exact,second,val-0335,Which is the most powerfull country in the world?,correct_hit,True,val-0335,Which is the most powerfull country in the world?,1.0,False,,,,31.52
+val-0337,val-p0169,exact,first,,What is the best way to broaden visions about the world?,correct_miss,False,,,,True,,,,33.38
+val-0338,val-p0169,exact,second,val-0337,What is the best way to broaden visions about the world?,correct_hit,True,val-0337,What is the best way to broaden visions about the world?,0.9999999999999998,False,,,,32.55
+val-0339,val-p0170,paraphrase,first,,"In The Hobbit and Lord of the Rings, when was Gandalf proven to be factually wrong?",correct_miss,False,,,,True,,,,37.61
+val-0340,val-p0170,paraphrase,second,val-0339,What are some times Gandalf as been completely wrong?,missed_reuse,False,,,0.7843705047770665,True,,,,32.04
+val-0341,val-p0171,exact,first,,Why do you smell burnt toast before you have a stroke?,correct_miss,False,,,,True,,,,31.87
+val-0342,val-p0171,exact,second,val-0341,Why do you smell burnt toast before you have a stroke?,correct_hit,True,val-0341,Why do you smell burnt toast before you have a stroke?,0.9999999999999998,False,,,,34.39
+val-0343,val-p0172,exact,first,,In outer space how do rockets move if there environment is a vacuum?,correct_miss,False,,,,True,,,,34.4
+val-0344,val-p0172,exact,second,val-0343,In outer space how do rockets move if there environment is a vacuum?,correct_hit,True,val-0343,In outer space how do rockets move if there environment is a vacuum?,1.0,False,,,,35.62
+val-0345,val-p0173,exact,first,,As a software engineering student what are some important things I should learn?,correct_miss,False,,,,True,,,,34.38
+val-0346,val-p0173,exact,second,val-0345,As a software engineering student what are some important things I should learn?,correct_hit,True,val-0345,As a software engineering student what are some important things I should learn?,1.0000000000000002,False,,,,34.28
+val-0347,val-p0174,paraphrase,first,,What should a girl know by age 16?,correct_miss,False,,,,True,,,,29.46
+val-0348,val-p0174,paraphrase,second,val-0347,What should girls know by age of 16?,missed_reuse,False,,,0.9617373204957627,True,,,,32.35
+val-0349,val-p0175,paraphrase,first,,How do I find mentors in NYC for SaaS startup I want to start?,correct_miss,False,,,,True,,,,33.95
+val-0350,val-p0175,paraphrase,second,val-0349,"How do I find investors, visionaries and mentors for my startup at ideation stage?",missed_reuse,False,,,0.6644500566420742,True,,,,34.64
+val-0351,val-p0176,exact,first,,Mysql with JavaScript?,correct_miss,False,,,,True,,,,31.49
+val-0352,val-p0176,exact,second,val-0351,Mysql with JavaScript?,correct_hit,True,val-0351,Mysql with JavaScript?,1.0000000000000002,False,,,,31.88
+val-0353,val-p0177,different_hard,first,,How could Hinduism be reformed?,correct_miss,False,,,,True,,,,32.7
+val-0354,val-p0177,different_hard,second,,How would Hinduism be reformed?,correct_miss,False,,,0.9619941212573618,True,,,,38.86
+val-0355,val-p0178,exact,first,,What is the MICA hostel like?,correct_miss,False,,,,True,,,,32.62
+val-0356,val-p0178,exact,second,val-0355,What is the MICA hostel like?,correct_hit,True,val-0355,What is the MICA hostel like?,1.0,False,,,,31.47
+val-0357,val-p0179,paraphrase,first,,Which is the best book for Engineering students to understand Riemann Hypothesis?,correct_miss,False,,,,True,,,,35.13
+val-0358,val-p0179,paraphrase,second,val-0357,What are the Best books on Riemann hypothesis?,missed_reuse,False,,,0.8939083582904301,True,,,,34.54
+val-0359,val-p0180,paraphrase,first,,How do I estimate the cost of an android app?,correct_miss,False,,,,True,,,,36.5
+val-0360,val-p0180,paraphrase,second,val-0359,How do I calculate the cost of an Android app?,missed_reuse,False,,,0.9514629510753568,True,,,,35.58
+val-0361,val-p0181,different_hard,first,,What is the gender ratio in China as of 2014?,correct_miss,False,,,,True,,,,34.87
+val-0362,val-p0181,different_hard,second,,What is the gender ratio in Australia in 2014?,correct_miss,False,,,0.7006734048122083,True,,,,31.02
+val-0363,val-p0182,exact,first,,How would be our life be like without Google?,correct_miss,False,,,,True,,,,30.3
+val-0364,val-p0182,exact,second,val-0363,How would be our life be like without Google?,correct_hit,True,val-0363,How would be our life be like without Google?,1.0,False,,,,33.87
+val-0365,val-p0183,paraphrase,first,,What are some common household products that kill spiders and how are they used?,correct_miss,False,,,,True,,,,34.25
+val-0366,val-p0183,paraphrase,second,val-0365,What are some common household products that kill spiders?,missed_reuse,False,,,0.9722577964491611,True,,,,37.51
+val-0367,val-p0184,different_hard,first,,What is enlightenment according to Hinduism?,correct_miss,False,,,,True,,,,34.03
+val-0368,val-p0184,different_hard,second,,What is Hinduism?,correct_miss,False,,,0.6586553380204283,True,,,,33.18
+val-0369,val-p0185,exact,first,,What is the difference between chemokine and cytokine?,correct_miss,False,,,,True,,,,46.4
+val-0370,val-p0185,exact,second,val-0369,What is the difference between chemokine and cytokine?,correct_hit,True,val-0369,What is the difference between chemokine and cytokine?,1.0000000000000002,False,,,,36.96
+val-0371,val-p0186,different_hard,first,,What is the true happiness?,correct_miss,False,,,,True,,,,32.42
+val-0372,val-p0186,different_hard,second,,Is there true happiness?,correct_miss,False,,,0.8535575107783967,True,,,,33.3
+val-0373,val-p0187,exact,first,,What's the difference between scattering and diffraction?,correct_miss,False,,,,True,,,,35.21
+val-0374,val-p0187,exact,second,val-0373,What's the difference between scattering and diffraction?,correct_hit,True,val-0373,What's the difference between scattering and diffraction?,0.9999999999999998,False,,,,35.41
+val-0375,val-p0188,exact,first,,Where can I find Fundamentals of Database Managment Systems by Anshuman Sharma?,correct_miss,False,,,,True,,,,34.6
+val-0376,val-p0188,exact,second,val-0375,Where can I find Fundamentals of Database Managment Systems by Anshuman Sharma?,correct_hit,True,val-0375,Where can I find Fundamentals of Database Managment Systems by Anshuman Sharma?,1.0,False,,,,33.48
+val-0377,val-p0189,paraphrase,first,,What are the most complex indie video games?,correct_miss,False,,,,True,,,,33.27
+val-0378,val-p0189,paraphrase,second,val-0377,What is the most technically ambitious video game made by a small indie company?,missed_reuse,False,,,0.8246853034862612,True,,,,33.68
+val-0379,val-p0190,different_easy,first,,Is Malaysia is good for mbbs studies?,correct_miss,False,,,,True,,,,33.16
+val-0380,val-p0190,different_easy,second,,Is age just a number as both parties are of legal age?,correct_miss,False,,,0.016707075648342992,True,,,,33.26
+val-0381,val-p0191,paraphrase,first,,Is it better to be good at a few things OR an average in many things?,correct_miss,False,,,,True,,,,35.98
+val-0382,val-p0191,paraphrase,second,val-0381,"Is it better to be above average at everything, or a master at a few things and below average at the rest?",missed_reuse,False,,,0.7691311765728664,True,,,,33.67
+val-0383,val-p0192,exact,first,,How can I improve reading comprehension passages?,correct_miss,False,,,,True,,,,32.98
+val-0384,val-p0192,exact,second,val-0383,How can I improve reading comprehension passages?,correct_hit,True,val-0383,How can I improve reading comprehension passages?,1.0,False,,,,33.91
+val-0385,val-p0193,different_hard,first,,What is the difference between ethical hacking and non-ethical hacking?,correct_miss,False,,,,True,,,,31.06
+val-0386,val-p0193,different_hard,second,,What's the difference between IT security and ethical hacking?,correct_miss,False,,,0.8490004086301918,True,,,,33.97
+val-0387,val-p0194,different_easy,first,,How is cash on delivery a positive & negative for ecommerce in India?,correct_miss,False,,,,True,,,,30.34
+val-0388,val-p0194,different_easy,second,,How is the cash-on-delivery model working out for ecommerce players in India? What are the typical rejection rates by customers after delivery?,correct_miss,False,,,0.7315254322427676,True,,,,35.14
+val-0389,val-p0195,paraphrase,first,,How do I get supply and logistics collaboration free proposal sample?,correct_miss,False,,,,True,,,,32.09
+val-0390,val-p0195,paraphrase,second,val-0389,How do I get supply and logistics collaboration free sample proposal?,correct_hit,True,val-0389,How do I get supply and logistics collaboration free proposal sample?,0.9864634768391775,False,,,,32.84
+val-0391,val-p0196,different_hard,first,,How can I unblock an IMEI (International Mobile Equipment Identity) number?,correct_miss,False,,,,True,,,,33.91
+val-0392,val-p0196,different_hard,second,,How can I block an IMEI (International Mobile Equipment Identity) number?,correct_miss,False,,,0.9015720606478774,True,,,,34.5
+val-0393,val-p0197,exact,first,,How can I teach myself machine learning?,correct_miss,False,,,,True,,,,30.31
+val-0394,val-p0197,exact,second,val-0393,How can I teach myself machine learning?,correct_hit,True,val-0393,How can I teach myself machine learning?,1.0,False,,,,31.48
+val-0395,val-p0198,different_hard,first,,Do employees at Alpha & Omega have a good work-life balance? Does this differ across positions and departments?,correct_miss,False,,,,True,,,,34.2
+val-0396,val-p0198,different_hard,second,,Do employees at Omega Flex have a good work-life balance? Does this differ across positions and departments?,correct_miss,False,,,0.8787188138682103,True,,,,33.09
+val-0397,val-p0199,paraphrase,first,,What is one incident of your life which you want to share with all?,correct_miss,False,,,,True,,,,32.24
+val-0398,val-p0199,paraphrase,second,val-0397,What is that one incident of your life which you really want to share with all?,missed_reuse,False,,,0.961691850356818,True,,,,32.61
+val-0399,val-p0200,different_easy,first,,Why are Europe and Asia separate continents when all of it was once considered Laurasia?,correct_miss,False,,,,True,,,,34.73
+val-0400,val-p0200,different_easy,second,,How can you cook a frozen pot roast in a crock pot?,correct_miss,False,,,-0.04251467749351797,True,,,,36.53

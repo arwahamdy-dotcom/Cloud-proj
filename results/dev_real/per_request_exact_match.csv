@@ -1,0 +1,25 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+dev-0001,dev-p0001,different_hard,first,,What makes you a woman?,correct_miss,False,,,,True,35.0,34.0,,3250.65
+dev-0002,dev-p0001,different_hard,second,,What makes a woman complete?,correct_miss,False,,,,True,35.0,300.0,,26476.73
+dev-0003,dev-p0002,different_easy,first,,"I want to be a software engineer. Should I go to college or a programming school like App Academy, Bloc or General Assembly? If I go to a programming school, what are the chances of me getting a job at Google or Facebook?",correct_miss,False,,,,True,77.0,577.0,,54287.26
+dev-0004,dev-p0002,different_easy,second,,How good is the MACH (Microsoft Academy of College Hires) - IT program?,correct_miss,False,,,,True,47.0,43.0,,4115.78
+dev-0005,dev-p0003,different_easy,first,,What's the cheapest chat site?,correct_miss,False,,,,True,36.0,196.0,,17315.02
+dev-0006,dev-p0003,different_easy,second,,What are the best chat sites?,correct_miss,False,,,,True,36.0,307.0,,26993.72
+dev-0007,dev-p0004,paraphrase,first,,Do scientists play video games?,correct_miss,False,,,,True,35.0,82.0,,8099.03
+dev-0008,dev-p0004,paraphrase,second,dev-0007,Do young scientists like playing video games?,missed_reuse,False,,,,True,37.0,105.0,,9933.18
+dev-0009,dev-p0005,exact,first,,How do I promote my online business?,correct_miss,False,,,,True,37.0,231.0,,20401.14
+dev-0010,dev-p0005,exact,second,dev-0009,How do I promote my online business?,correct_hit,True,dev-0009,How do I promote my online business?,,False,,,,40.94
+dev-0011,dev-p0006,paraphrase,first,,What is the best way to deal with bad people?,correct_miss,False,,,,True,40.0,303.0,,26829.91
+dev-0012,dev-p0006,paraphrase,second,dev-0011,How can we deal with bad people?,missed_reuse,False,,,,True,37.0,507.0,,44596.49
+dev-0013,dev-p0007,different_easy,first,,Will 4k broadcasts of sports be a possibility in the future?,correct_miss,False,,,,True,43.0,97.0,,8806.96
+dev-0014,dev-p0007,different_easy,second,,Which sport would you like to try in the future?,correct_miss,False,,,,True,40.0,36.0,,3327.77
+dev-0015,dev-p0008,different_hard,first,,"Which blind spots does the pseudoscience have or propagate, project, propel and propaganda for/towards the Dalits?",correct_miss,False,,,,True,53.0,126.0,,11158.96
+dev-0016,dev-p0008,different_hard,second,,"Which blind spots does the Islam have or propagate, project, propel and propaganda for/towards the Dalits?",correct_miss,False,,,,True,51.0,60.0,,5439.81
+dev-0017,dev-p0009,exact,first,,How was your first masturbation experience? When was it?,correct_miss,False,,,,True,40.0,38.0,,3610.76
+dev-0018,dev-p0009,exact,second,dev-0017,How was your first masturbation experience? When was it?,correct_hit,True,dev-0017,How was your first masturbation experience? When was it?,,False,,,,38.2
+dev-0019,dev-p0010,exact,first,,Why are some Japanese TV shows so bizarre?,correct_miss,False,,,,True,38.0,435.0,,40058.35
+dev-0020,dev-p0010,exact,second,dev-0019,Why are some Japanese TV shows so bizarre?,correct_hit,True,dev-0019,Why are some Japanese TV shows so bizarre?,,False,,,,14.03
+dev-0021,dev-p0011,different_hard,first,,What's it like to live in the Five Towns of New York?,correct_miss,False,,,,True,44.0,132.0,,11792.59
+dev-0022,dev-p0011,different_hard,second,,What is it like to live in New York?,correct_miss,False,,,,True,39.0,76.0,,6953.07
+dev-0023,dev-p0012,paraphrase,first,,What are your favorite programming tools?,correct_miss,False,,,,True,36.0,304.0,,28206.61
+dev-0024,dev-p0012,paraphrase,second,dev-0023,What are some of your favorite programming tools?,missed_reuse,False,,,,True,38.0,378.0,,35484.94

@@ -1,0 +1,4 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+dev-0008,dev-p0004,paraphrase,second,dev-0007,Do young scientists like playing video games?,missed_reuse,False,,,,True,37.0,105.0,,9933.18
+dev-0012,dev-p0006,paraphrase,second,dev-0011,How can we deal with bad people?,missed_reuse,False,,,,True,37.0,507.0,,44596.49
+dev-0024,dev-p0012,paraphrase,second,dev-0023,What are some of your favorite programming tools?,missed_reuse,False,,,,True,38.0,378.0,,35484.94

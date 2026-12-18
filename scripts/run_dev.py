@@ -12,6 +12,7 @@ RESULT_FIELDS = (
     "llm_called",
     "prompt_tokens",
     "completion_tokens",
+    "similarity",  # Role 3: only filled in semantic_cache mode, null otherwise
 )
 
 
@@ -66,6 +67,7 @@ def reset_cache(server_url, request_id):
 def run_request(server_url, row, mode):
     request_id = row["request_id"]
     payload = {"request_id": request_id, "prompt": row["prompt"], "mode": mode}
+    answer = None
     record = {
         "request_id": request_id,
         "mode": mode,
@@ -78,7 +80,9 @@ def run_request(server_url, row, mode):
         result = post_json(f"{server_url}/ask", payload, timeout=130)
         if result["request_id"] != request_id or result["mode"] != mode:
             raise ValueError("Response request_id or mode did not match the request.")
-        record.update({field: result[field] for field in RESULT_FIELDS})
+        # "similarity" is optional: baseline responses do not include it.
+        record.update({field: result.get(field) if field == "similarity" else result[field] for field in RESULT_FIELDS})
+        answer = result.get("answer")
     except HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
         record["error"] = f"HTTP {exc.code}: {detail}"
@@ -86,15 +90,17 @@ def run_request(server_url, row, mode):
         record["error"] = str(exc) or type(exc).__name__
 
     record["latency_ms"] = round((perf_counter() - start) * 1000, 2)
-    return record
+    return record, answer
 
 
 def main():
     parser = argparse.ArgumentParser(description="Replay a baseline workload in CSV order.")
-    parser.add_argument("--mode", required=True, choices=("no_cache", "exact_match"))
+    parser.add_argument("--mode", required=True, choices=("no_cache", "exact_match", "semantic_cache"))
     parser.add_argument("--workload", required=True, type=Path, help="Input request CSV")
     parser.add_argument("--out", required=True, type=Path, help="Output JSONL log")
     parser.add_argument("--server-url", default="http://127.0.0.1:8000")
+    parser.add_argument("--answers-out", type=Path, default=None,
+                        help="Optional separate JSONL file with request_id, prompt and answer text (for answer review)")
     args = parser.parse_args()
 
     if args.out.resolve() == args.workload.resolve():
@@ -111,6 +117,7 @@ def main():
     previous_pair_id = None
     failures = 0
 
+    answers_file = args.answers_out.open("w", encoding="utf-8") if args.answers_out else None
     with partial_path.open("w", encoding="utf-8") as log:
         for index, row in enumerate(rows, start=1):
             pair_id = row["pair_id"]
@@ -118,8 +125,10 @@ def main():
                 reset_cache(server_url, row["request_id"])
                 previous_pair_id = pair_id
 
-            record = run_request(server_url, row, args.mode)
+            record, answer = run_request(server_url, row, args.mode)
             log.write(json.dumps(record) + "\n")
+            if answers_file:
+                answers_file.write(json.dumps({"request_id": row["request_id"], "prompt": row["prompt"], "answer": answer}) + "\n")
 
             status = "ok"
             if record["error"]:
@@ -127,6 +136,8 @@ def main():
                 status = "failed"
             print(f"{index}/{len(rows)} {row['request_id']} {status}", flush=True)
 
+    if answers_file:
+        answers_file.close()
     partial_path.replace(args.out)
     print(f"Wrote {len(rows)} records to {args.out} ({failures} failed).")
     return 1 if failures else 0

@@ -1,0 +1,2 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+val-0350,val-p0175,paraphrase,second,val-0349,"How do I find investors, visionaries and mentors for my startup at ideation stage?",missed_reuse,False,,,0.6644500566420742,True,,,,35.05

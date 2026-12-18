@@ -1,0 +1,5 @@
+type,run,correct_hit,correct_miss,missed_reuse,wrong_hit
+different_easy,t0.96,0,100,0,0
+different_hard,t0.96,0,97,0,3
+exact,t0.96,50,50,0,0
+paraphrase,t0.96,16,50,34,0

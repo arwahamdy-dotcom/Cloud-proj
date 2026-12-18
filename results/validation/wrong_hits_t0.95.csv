@@ -1,0 +1,5 @@
+request_id,pair_id,type,role,acceptable,prompt,verdict,cache_hit,matched_request_id,matched_prompt,similarity,llm_called,prompt_tokens,completion_tokens,total_tokens,latency_ms
+val-0176,val-p0088,different_hard,second,,Do you think traditional security methods will still be valid? Why? Or Why not?,wrong_hit,True,val-0175,Do you think traditional security methods will still be valid?,0.986346200244174,False,,,,34.75
+val-0190,val-p0095,different_hard,second,,What is the minimum gate cut off mark in electrical for joining in any of the PSU's in India?,wrong_hit,True,val-0189,What is the minimum gate cut off mark for joining in any of the PSU's in India?,0.9715159599595123,False,,,,49.21
+val-0234,val-p0117,different_hard,second,,Who are some of the best poetry authors?,wrong_hit,True,val-0233,Who are some good poetry authors?,0.9598190954979395,False,,,,33.37
+val-0354,val-p0177,different_hard,second,,How would Hinduism be reformed?,wrong_hit,True,val-0353,How could Hinduism be reformed?,0.9619941212573618,False,,,,32.22
