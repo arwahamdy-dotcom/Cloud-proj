@@ -1,13 +1,13 @@
 # Role 3 - Semantic Cache and Validation (beginner guide)
 
 This guide shows how to install, run, test, validate and demo the **semantic_cache** mode.
-Windows PowerShell commands are for your laptop. Linux commands are for the AWS EC2 machine.
+Windows PowerShell commands are for your laptop. Linux commands are for the shared cloud VM. **The team deployed on Azure (Ubuntu VM `vm-semantic-cache`, approved by the instructor); where this guide says AWS / EC2 / S3 / `.pem`, read Azure VM / Azure Blob Storage / SSH key. The step-by-step for the Azure VM is `docs/ROLE3_AZURE_RUNBOOK.md`.**
 Every step says **where** to run it, **what** it does, **what success looks like** and **what to check if it fails**.
 
 > **Honest status (read first).**
 > * Real Qwen (Ollama, `qwen2.5:1.5b`) was installed on the dev laptop (on drive D:) after the first round. With it: the real-Ollama pytest passed, and the 24-request dev workload ran for all three modes with real answers (`logs/dev_real/`, `results/dev_real/`, 0 failed).
 > * The 10-threshold validation sweep (`logs/validation/`) used a **stub LLM** (fake answers) because real Qwen on this CPU-only laptop takes about 20-30 s per call. That is valid for hit/miss decisions (they depend only on embeddings) but **not** for latency, tokens or answer quality. Frozen threshold 0.96 was then re-run with real Qwen on all 400 validation requests (`results/validation_real/`, 400/400, 0 failed, about 2.3 hours): same 69 hits / 66 correct / 3 wrong, with real tokens (102,142) and latency (cache hit median 29 ms, miss median 23 s, local laptop, not AWS).
-> * The final held-out run on AWS has **not** been executed. See `docs/ROLE3_TRACEABILITY.md` for the full status.
+> * The final held-out run (600 requests, on the Azure VM) has **not** been executed. See `docs/ROLE3_TRACEABILITY.md` for the full status.
 
 ---------------------------------------------------------------------------
 
@@ -26,7 +26,7 @@ Two different models are used and they must not be confused:
 | Size | ~22M parameters, ~90 MB | ~1.5B parameters |
 | When used | On every `semantic_cache` request | Only on a miss (and in baselines) |
 
-Why MiniLM: it is small and fast on CPU, free (no paid API), trained for English sentence similarity (QQP is English questions), and works with the installed Python/torch. Measured on the dev laptop (12 CPU threads): model load about 12 s, about 16 ms per question (median), about 0.5 GB process memory. **Not yet measured on EC2.**
+Why MiniLM: it is small and fast on CPU, free (no paid API), trained for English sentence similarity (QQP is English questions), and works with the installed Python/torch. Measured on the dev laptop (12 CPU threads): model load about 12 s, about 16 ms per question (median), about 0.5 GB process memory. **Not yet measured on the cloud VM.**
 
 ---------------------------------------------------------------------------
 
@@ -166,7 +166,7 @@ If the server does not start: check that port 8100 is free and the model loads (
 
 Rule used (documented before freezing): keep thresholds with **wrong hits <= 5% of hits**, then pick the one with the **most correct hits**. Result: **0.96**. It is recorded in `config/semantic_config.json` and as `DEFAULT_THRESHOLD` in `semantic_cache.py` (a test checks they match). Role 1 must confirm. **Do not change it after looking at held-out results.**
 
-## 10. Connect to the shared AWS machine (Linux, needs Role 4)
+## 10. Connect to the shared cloud VM (Linux, needs Role 4; Azure: see ROLE3_AZURE_RUNBOOK.md)
 
 You need from Role 4: the EC2 public IP/DNS, the user name (often `ec2-user` or `ubuntu`), the `.pem` key file, the region, the instance type, the S3 paths. **Never put the `.pem` file or AWS keys in Git.**
 ```powershell
@@ -188,13 +188,14 @@ curl -fsS http://127.0.0.1:8000/semantic/info
 ```
 Success: JSON with `"threshold": 0.96` and the answer model.
 
-## 11. Final semantic run on AWS (Linux, on EC2) - NOT executed yet
+## 11. Final semantic run on the cloud VM (Azure; AWS also supported by the script) - NOT executed yet
 
 Prerequisites: the final file is `data/v1/requests_test.csv` (600 requests; decision recorded in `docs/ROLE3_TRACEABILITY.md` section 2), Role 2 uses the same file, same commit, same instance, Ollama/Qwen works. The output files must not exist yet (the script refuses to overwrite old evidence; move them first).
 ```bash
-bash scripts/run_final_semantic.sh <aws-region> <instance-type> s3://<bucket>/<path>/semantic_cache.jsonl
+bash scripts/run_final_semantic.sh azure swedencentral Standard_D2s_v5 https://semanticcachedata2026.blob.core.windows.net/semantic-cache-logs/semantic_cache.jsonl
+# (AWS: bash scripts/run_final_semantic.sh aws <region> <instance-type> s3://<bucket>/<path>/semantic_cache.jsonl)
 ```
-(the S3 argument is optional). It starts the backend, runs the shared runner on `data/v1/requests_test.csv`, writes `logs/semantic_cache.jsonl` and `logs/semantic_cache_metadata.json`, and uploads if an S3 path was given. Before the run it checks (through `scripts/check_semantic_info.py`) that the backend really loaded the frozen embedding model, the pinned revision `c9745ed1d9f207416be6d2e6f8de32d1f16199bf` and threshold 0.96; if not, it stops. It also stops with a non-zero exit code, writes no metadata and uploads nothing if the backend is not ready, any request failed, or the log is not complete (600 records, no failed/missing/duplicate ids, workload order). Success: `Wrote 600 records ... (0 failed)` and then `Done.`. If it fails: `logs/uvicorn_semantic.txt` has the server messages; "Could not get a response from Ollama" -> Ollama/Qwen is not running on EC2. To rehearse the script itself without AWS: `bash tests/dry_run_final_script.sh` (24 dev requests, fake LLM, fake `aws`; its numbers are not results).
+(the upload argument is optional; an Azure blob URL uses the VM managed identity through `az`, no keys). Stop the `semantic-cache-api` service first (`sudo systemctl stop semantic-cache-api`): the script refuses to run if another backend already answers on port 8000, and it also refuses if tracked files differ from the Git commit. It starts the backend, runs the shared runner on `data/v1/requests_test.csv`, writes `logs/semantic_cache.jsonl` and `logs/semantic_cache_metadata.json`, and uploads if an S3 path was given. Before the run it checks (through `scripts/check_semantic_info.py`) that the backend really loaded the frozen embedding model, the pinned revision `c9745ed1d9f207416be6d2e6f8de32d1f16199bf` and threshold 0.96; if not, it stops. It also stops with a non-zero exit code, writes no metadata and uploads nothing if the backend is not ready, any request failed, or the log is not complete (600 records, no failed/missing/duplicate ids, workload order). Success: `Wrote 600 records ... (0 failed)` and then `Done.`. If it fails: `logs/uvicorn_semantic.txt` has the server messages; "Could not get a response from Ollama" -> Ollama/Qwen is not running on EC2. To rehearse the script itself without AWS: `bash tests/dry_run_final_script.sh` (24 dev requests, fake LLM, fake `az`/`aws`; its numbers are not results).
 Then score and analyse (laptop or EC2):
 ```bash
 python scripts/score.py --eval data/v1/eval_test.jsonl --requests data/v1/requests_test.csv --manifest data/v1/manifest.json --run semantic_cache=logs/semantic_cache.jsonl --out results/final_semantic_only

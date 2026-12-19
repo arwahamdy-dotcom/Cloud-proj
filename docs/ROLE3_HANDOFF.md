@@ -1,6 +1,6 @@
 # Role 3 handoff
 
-Status in one line: semantic mode is implemented and tested; the 10-threshold validation sweep ran with a **stub LLM (decisions only)** and the frozen threshold 0.96 was re-run with **real Qwen on all 400 validation requests** (local, not AWS, `results/validation_real/`); the final AWS run is **not executed**; Role 1 review of the threshold is **pending**.
+Status in one line: semantic mode is implemented and tested; the 10-threshold validation sweep ran with a **stub LLM (decisions only)** and the frozen threshold 0.96 was re-run with **real Qwen on all 400 validation requests** (local, not AWS, `results/validation_real/`); the final run on the Azure VM (600 requests) is **not executed** (needs SSH access from Role 4, see `docs/ROLE3_AZURE_RUNBOOK.md`); the threshold 0.96 is agreed according to Role 1's message of 19 Dec.
 
 ## For Role 1 (Dataset and Evaluation)
 * Validation logs (one per threshold, 400 records each, 0 failed): `logs/validation/val_t070.jsonl ... val_t098.jsonl`, each with `val_tXXX.meta.json` (checksums, versions, times). Thresholds: 0.70, 0.75, 0.80, 0.85, 0.90, 0.92, 0.95, 0.96, 0.97, 0.98.
@@ -25,7 +25,7 @@ Status in one line: semantic mode is implemented and tested; the 10-threshold va
 * Start: `python -m uvicorn app:app --host 127.0.0.1 --port 8000` (one worker). Start-up takes about 10-15 s to load the embedding model.
 * Verify: `curl -fsS http://127.0.0.1:8000/semantic/info` shows model, revision, threshold, answer model. Then the three-request demo: `python scripts/demo_semantic.py`.
 * Resources (dev laptop, 12 CPU threads; **not measured on EC2**): about 0.5 GB RAM for the backend process with the embedding model, about 16 ms per embedding. Qwen needs its own memory.
-* Final run: `bash scripts/run_final_semantic.sh <region> <instance-type> [s3-uri]` - needs the shared EC2 box, the final test CSV, the reviewed commit, and (for upload) the EC2 role with S3 write access. Please send me: EC2 access, region, instance type, S3 paths, commit hash, and the first successful real `/ask` evidence.
+* Final run: `bash scripts/run_final_semantic.sh azure swedencentral Standard_D2s_v5 https://semanticcachedata2026.blob.core.windows.net/semantic-cache-logs/semantic_cache.jsonl` - run on the Azure VM (step by step: `docs/ROLE3_AZURE_RUNBOOK.md`). Needs: SSH access (user, key, current IP) from Role 4, the Git commit Role 2 used for the baselines, and the VM managed identity for the upload.
 
 ## Files to send (checklist)
 `config/semantic_config.json`, `logs/validation/`, `results/validation/`, `docs/ROLE3_REPORT.md`, `docs/ROLE3_ERROR_ANALYSIS.md`, `docs/ROLE3_README.md`, the source changes (`app.py`, `semantic_cache.py`, `scripts/*`, `tests/`, `requirements.txt`).

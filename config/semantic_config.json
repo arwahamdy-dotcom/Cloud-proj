@@ -1,5 +1,5 @@
 {
-  "status": "frozen by Role 3 on validation results only; awaiting Role 1 review (Role 1 has not confirmed yet)",
+  "status": "frozen by Role 3 on validation results only; Role 1 message of 2026-12-19 states 0.96 is the agreed threshold (no written review in the repository)",
   "frozen_on": "2026-12-12",
   "semantic_threshold": 0.96,
   "hit_rule": "cache hit when cosine similarity >= semantic_threshold",

@@ -1,9 +1,12 @@
-== A. happy path (fake LLM, fake aws)
+== A. happy path on Azure (fake LLM, fake az)
   PASS: exit code 0
   PASS: log written
   PASS: metadata written
-  PASS: two S3 uploads
   PASS: log has 24 records
+  PASS: two blob uploads
+  PASS: upload uses the managed identity (--auth-mode login), no --overwrite
+  PASS: upload names are right
+  PASS: metadata says Azure, region, size
 == B. refuses to overwrite an existing log
   PASS: exit code not 0
   PASS: no upload
@@ -25,5 +28,15 @@
   PASS: message says failed requests
   PASS: no metadata
   PASS: no upload
+== G. another backend already runs on the port (for example the systemd service)
+  PASS: exit code not 0
+  PASS: message says a backend is already running
+  PASS: no log, no upload
+== H. unknown cloud provider
+  PASS: exit code not 0
+== I. tracked file changed since the commit (not one Git commit)
+  PASS: exit code not 0
+  PASS: message says uncommitted changes
+  PASS: no log, no upload
 
-Result: 21 passed, 0 failed (temp files in /tmp/tmp.AipLBuOYLT)
+Result: 31 passed, 0 failed (temp files in /tmp/tmp.ehXdhpEJNR)

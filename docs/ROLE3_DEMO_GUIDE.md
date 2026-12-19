@@ -50,9 +50,9 @@ Invoke-RestMethod http://127.0.0.1:8000/semantic/info    # shows semantic_entrie
 * Show the log of a workload run: `results/dev/` or `logs/validation/val_t096.jsonl` - each record has `similarity`.
 * Compare thresholds: `results/validation/threshold_comparison.md`.
 
-### Same flow on AWS
-1. Ask Role 4 for the EC2 address and whether port 8000 is open to your IP (or use SSH).
-2. Through SSH, on EC2: `python scripts/demo_semantic.py --server-url http://127.0.0.1:8000`. From your laptop (only if Role 4 opened port 8000): `--server-url http://<EC2-IP>:8000`.
+### Same flow on the cloud VM (Azure; the steps are the same on AWS)
+1. Ask Role 4 for the VM address and whether port 8000 is open to your IP (or use SSH).
+2. Through SSH, on the VM: `python scripts/demo_semantic.py --server-url http://127.0.0.1:8000`. From your laptop (only if Role 4 opened port 8000): `--server-url http://<VM-IP>:8000`.
 3. Show the same three results plus `/semantic/info` (the `threshold` must be 0.96). Do not claim an AWS run until you actually did it.
 
 ## C. Speaking script (simple English, about 2 minutes)
