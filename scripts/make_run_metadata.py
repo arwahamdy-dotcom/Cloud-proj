@@ -1,15 +1,15 @@
-"""Role 3 - write the run metadata JSON for the final semantic_cache run.
+"""Role 3 - write the run metadata JSON for the final semantic_cache run (Azure VM or AWS EC2).
 
 Only real values are written. Anything that cannot be found is stored as null
-(never guessed). Values that only the person running on AWS knows (region,
-instance type, S3 path) are passed on the command line.
+(never guessed). Values that only the person running on AWS knows (cloud provider,
+region, VM size / instance type, storage path) are passed on the command line.
 
 Usage (on the machine that ran the experiment, with the backend still running):
   python scripts/make_run_metadata.py --log logs/semantic_cache.jsonl \
       --workload data/v1/requests_test.csv --eval data/v1/eval_test.jsonl \
       --started 2026-12-14T10:00:00Z --finished 2026-12-14T10:45:00Z \
-      --environment "AWS EC2" --aws-region eu-west-1 --instance-type t3.large \
-      --s3-uri s3://<bucket>/logs/semantic_cache.jsonl --server-url http://127.0.0.1:8000 \
+      --environment "Azure VM" --cloud-provider azure --region swedencentral --vm-size Standard_D2s_v5 \
+      --storage-uri https://<account>.blob.core.windows.net/<container>/semantic_cache.jsonl --server-url http://127.0.0.1:8000 \
       --out logs/semantic_cache_metadata.json
 """
 import argparse
@@ -32,10 +32,11 @@ def main():
     parser.add_argument("--server-url", default="http://127.0.0.1:8000")
     parser.add_argument("--started", help="UTC ISO time the run started (from your notes)")
     parser.add_argument("--finished", help="UTC ISO time the run finished")
-    parser.add_argument("--environment", default=None, help='e.g. "AWS EC2" or "local laptop"')
-    parser.add_argument("--aws-region", default=None)
-    parser.add_argument("--instance-type", default=None)
-    parser.add_argument("--s3-uri", default=None)
+    parser.add_argument("--environment", default=None, help='e.g. "Azure VM", "AWS EC2" or "local laptop"')
+    parser.add_argument("--cloud-provider", default=None, help="azure or aws")
+    parser.add_argument("--region", default=None, help="e.g. swedencentral")
+    parser.add_argument("--vm-size", default=None, help="Azure VM size or EC2 instance type, e.g. Standard_D2s_v5")
+    parser.add_argument("--storage-uri", default=None, help="Blob/S3 location of the uploaded log")
     parser.add_argument("--git-commit", default=None, help="Use if git is not installed on this machine")
     parser.add_argument("--generation-settings", default="Ollama defaults (no overrides set in app.py); same as the baselines")
     parser.add_argument("--allow-incomplete", action="store_true",
@@ -80,8 +81,9 @@ def main():
         "dataset_sha256": sha256_of(workload),
         "eval_file": args.eval,
         "request_count": len(rows),
-        "aws_region": args.aws_region,
-        "ec2_instance_type": args.instance_type,
+        "cloud_provider": args.cloud_provider,
+        "region": args.region,
+        "vm_size": args.vm_size,
         "execution_environment": args.environment,
         "answer_model": info.get("answer_model"),
         "generation_settings": args.generation_settings,
@@ -100,7 +102,7 @@ def main():
         "same_order_as_workload": checks["same_order_as_workload"],
         "raw_log_file": args.log,
         "raw_log_sha256": sha256_of(args.log),
-        "s3_uri": args.s3_uri,
+        "storage_uri": args.storage_uri,
     }
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(metadata, indent=2), encoding="utf-8")
