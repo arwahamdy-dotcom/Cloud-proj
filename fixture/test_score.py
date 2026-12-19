@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """python fixture/test_score.py  -> runs the scorer on the fixture and checks known metrics."""
 import json, subprocess, sys, tempfile
 from pathlib import Path
@@ -23,4 +23,58 @@ with tempfile.TemporaryDirectory() as out:
     assert abs(se["median_latency_ms"] - 1000) < 1e-9
     wrong = (Path(out) / "wrong_hits_semantic_cache.csv").read_text()
     assert "fx-08" in wrong and "fx-07" in wrong
+    # Regression: missing and failed reusable requests remain in recall denominator.
+    regression_dir = Path(out) / "missing_failed_regression"
+    regression_dir.mkdir()
+
+    regression_eval = regression_dir / "eval.jsonl"
+    regression_log = regression_dir / "log.jsonl"
+    regression_out = regression_dir / "results"
+    regression_out.mkdir()
+
+    eval_rows = [
+        {"request_id": "base-1", "acceptable_prior_ids": []},
+        {"request_id": "missing-2", "acceptable_prior_ids": ["base-1"]},
+        {"request_id": "failed-3", "acceptable_prior_ids": ["base-1"]},
+    ]
+    regression_eval.write_text(
+        "\n".join(json.dumps(row) for row in eval_rows) + "\n",
+        encoding="utf-8",
+    )
+
+    log_rows = [
+        {
+            "request_id": "base-1",
+            "cache_hit": False,
+            "llm_called": True,
+            "prompt_tokens": 1,
+            "completion_tokens": 1,
+            "total_tokens": 2,
+            "latency_ms": 10,
+        },
+        {"request_id": "failed-3", "error": "simulated failure"},
+    ]
+    regression_log.write_text(
+        "\n".join(json.dumps(row) for row in log_rows) + "\n",
+        encoding="utf-8",
+    )
+
+    regression_cmd = [
+        sys.executable,
+        str(root.parent / "scripts" / "score.py"),
+        "--eval", str(regression_eval),
+        "--run", f"regression={regression_log}",
+        "--out", str(regression_out),
+        "--no-figures",
+    ]
+    subprocess.run(regression_cmd, check=True, capture_output=True, text=True)
+
+    regression_metrics = json.loads(
+        (regression_out / "summary.json").read_text(encoding="utf-8")
+    )["metrics"][0]
+
+    assert regression_metrics["missing"] == 1
+    assert regression_metrics["failed"] == 1
+    assert regression_metrics["reusable_requests"] == 2
+    assert regression_metrics["reuse_recall"] == 0
 print("fixture test passed: all expected metrics match")
