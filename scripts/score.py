@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Role 1 - score result logs against the expected-match file and make tables + graphs.
 
 Usage:
@@ -168,9 +168,9 @@ def score_run(label, path, ev, order, prompts):
     correct = int((sc.verdict == "correct_hit").sum())
     wrong = int((sc.verdict == "wrong_hit").sum())
     reusable = sum(
-    bool(ev[rid].get("acceptable_prior_ids"))
-    for rid in order
-)
+        bool(ev[rid].get("acceptable_prior_ids"))
+        for rid in order
+    )
     missed = int((sc.verdict == "missed_reuse").sum())
     lat = sc.latency_ms.dropna()
     if len(lat) < n:

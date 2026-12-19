@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """python fixture/test_score.py  -> runs the scorer on the fixture and checks known metrics."""
 import json, subprocess, sys, tempfile
 from pathlib import Path
